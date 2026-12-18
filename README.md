@@ -110,4 +110,4 @@ Gift pictures, figurines and sounds were generated with ElevenLabs tools; the bo
 
 ## Licence
 
-Code: [MIT](LICENSE). Media: see [ASSETS.md](ASSETS.md).
+Code: [MIT](LICENSE). The licence covers the source code only; images, sounds and fonts have their own terms, see [ASSETS.md](ASSETS.md).
