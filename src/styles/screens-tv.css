@@ -1,0 +1,835 @@
+/* ==========================================================================
+   PEEL & STEAL — The living-room display (/tv/CODE)
+   Drawn on a 1280×720 sheet and zoomed to the real screen (TvScreen sets the
+   zoom), so a 1080p television gets the same picture, larger.
+
+   Vertical budget on the sheet: 22 padding + 110 header + up to 562 of stage
+   + 26. Nothing scrolls and nothing is touched. Layout only; the paper itself
+   lives in craft.css.
+   ========================================================================== */
+
+.tv-root {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* Nothing inside the sheet may depend on the real viewport: the sheet is
+   always 1280×720 and the zoom does the scaling. */
+.tv-root .tv-shell {
+  gap: 51px;
+}
+
+/* --------------------------------------------------------------------------
+   Type, at a distance
+   -------------------------------------------------------------------------- */
+
+.tv-title {
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+.tv-heading {
+  font-size: 1.875rem;
+  line-height: 1.15;
+}
+
+.tv-headline {
+  font-size: 3.375rem;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.tv-text {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------------------------
+   Header: the brand under the garland, the facts on one line
+   -------------------------------------------------------------------------- */
+
+.tv-header {
+  flex: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 0 6px 180px;
+}
+
+.tv-header__facts {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  gap: 14px;
+}
+
+.tv-header .chip-pill,
+.tv-header .round-pill {
+  font-size: 1.375rem;
+  padding: 10px 20px 12px;
+}
+
+.tv-header .timer-pill {
+  min-width: 128px;
+  padding: 10px 22px 13px;
+  font-size: 2.25rem;
+}
+
+.tv-header .postmark-stamp {
+  padding: 7px 14px;
+  font-size: 1.125rem;
+}
+
+.tv-header .sound-toggle {
+  width: 60px;
+  height: 60px;
+}
+
+.tv-header .sound-toggle svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* --------------------------------------------------------------------------
+   The two columns
+   -------------------------------------------------------------------------- */
+
+.tv-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+
+.tv-column > .blindbox {
+  align-self: center;
+}
+
+/* --------------------------------------------------------------------------
+   Joining, or a table that cannot be found
+   -------------------------------------------------------------------------- */
+
+.tv-status {
+  flex: 1 1 auto;
+  display: grid;
+  place-items: center;
+  padding-left: 110px;
+}
+
+.tv-status__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 800px;
+  padding: 40px 60px 44px;
+  text-align: center;
+}
+
+.tv-status__title {
+  font-size: 2.75rem;
+  line-height: 1.1;
+}
+
+.tv-status__text {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.tv-status .paper-button {
+  min-height: 58px;
+  padding: 12px 28px 15px;
+  font-size: 1.3125rem;
+}
+
+/* --------------------------------------------------------------------------
+   Lobby: the code to type, the people already in
+   -------------------------------------------------------------------------- */
+
+.tv-invite {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 500px);
+  padding: 24px 28px 26px;
+  text-align: center;
+}
+
+.tv-invite__code {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 6rem; /* the largest type in the game, and the ceiling */
+  line-height: 1;
+  letter-spacing: 0.08em;
+  margin-left: 0.06em; /* tracking adds a space after the last letter */
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.tv-invite .qr-craft {
+  padding: 12px;
+}
+
+.tv-invite .qr-craft__label {
+  display: none; /* the code is already the largest thing on the screen */
+}
+
+/* Four figurines to a row: the column is 585 wide on the sheet. */
+.tv-roster {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 12px;
+  width: 100%;
+  padding-top: 26px; /* the hats stand above the discs */
+}
+
+.tv-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 134px;
+  text-align: center;
+}
+
+.tv-tile__name {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 1.625rem;
+  line-height: 1.15;
+}
+
+.tv-tile__badges {
+  display: flex;
+  gap: 8px;
+}
+
+.tv-tile .badge-tag {
+  padding: 5px 16px 7px;
+  font-size: 1.1875rem;
+}
+
+.tv-rules {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tv-rules__mascot {
+  flex: none;
+  width: 132px;
+  max-width: none;
+  height: auto;
+}
+
+.tv-rules__list {
+  margin: 12px 0 0;
+  padding-left: 1.25em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 1.3125rem;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   Reveal: what happened, then one table that says who picked whom
+   -------------------------------------------------------------------------- */
+
+.tv-outcome {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  align-self: stretch;
+}
+
+.tv-outcome__mascot {
+  flex: none;
+  width: 160px;
+  max-width: none;
+  height: auto;
+}
+
+.tv-list {
+  position: relative;
+  width: 100%;
+  padding: 18px 28px 20px;
+}
+
+.tv-rows {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.tv-row {
+  display: grid;
+  /* figurine, name, who they picked, this round, running total */
+  /* figurine, name, the gift if it is theirs, their bid, this round, running total */
+  grid-template-columns: 60px minmax(0, 1.1fr) 52px minmax(0, 1fr) 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 6px 0;
+  position: relative;
+}
+
+.tv-row + .tv-row {
+  border-top: 2px dashed var(--stitch);
+}
+
+.tv-row__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 1.4375rem;
+  line-height: 1.15;
+}
+
+.tv-row__detail {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 1.3125rem;
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+.tv-row__points,
+.tv-row__total {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 1.4375rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.tv-row__points {
+  color: var(--ink-soft);
+}
+
+.tv-row__points.is-plus {
+  color: var(--pine);
+}
+
+/* --------------------------------------------------------------------------
+   The end: who won, what was taken
+   -------------------------------------------------------------------------- */
+
+.tv-winner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  padding: 28px 32px 30px;
+}
+
+.tv-winner .tv-headline {
+  font-size: 2.75rem;
+}
+
+.tv-winner__mascot {
+  flex: none;
+  width: 176px;
+  max-width: none;
+  height: auto;
+}
+
+.tv-winner__text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.tv-winner__figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.tv-winner__figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.tv-winner__figure .fig {
+  --fig: 96px;
+}
+
+.tv-awards {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+/* A sewn strip of inked paper, not a button. */
+.tv-award {
+  flex: 1 1 0;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 10px 15px;
+  border-radius: 14px;
+  font-size: 1.1875rem;
+  line-height: 1.2;
+  text-align: center;
+  cursor: default;
+}
+
+.tv-award__names {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.tv-shelves {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.tv-shelf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 0;
+}
+
+.tv-shelf + .tv-shelf {
+  border-top: 2px dashed var(--stitch);
+}
+
+.tv-shelf__who {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.tv-shelf__rank {
+  flex: none;
+  width: 26px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.3125rem;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.tv-shelf__name {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 1.4375rem;
+  line-height: 1.15;
+}
+
+.tv-shelf__points {
+  font-weight: 400;
+  font-size: 1.1875rem;
+  color: var(--ink-soft);
+}
+
+.tv-shelf__gifts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 2px;
+}
+
+.tv-shelf__gifts img,
+.tv-shelf__gifts svg {
+  width: 76px;
+  height: 76px;
+}
+
+/* --------------------------------------------------------------------------
+   A full table (more than four): everything a size smaller, two to a row,
+   and the how-to gives way to the people.
+   -------------------------------------------------------------------------- */
+
+.tv-roster.is-crowded {
+  gap: 8px 12px;
+  padding-top: 22px;
+}
+
+.tv-roster.is-crowded .tv-tile {
+  width: 122px;
+  gap: 6px;
+}
+
+.tv-roster.is-crowded .tv-tile__name {
+  font-size: 1.4375rem;
+}
+
+.tv-rows.is-crowded {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+}
+
+.tv-rows.is-crowded .tv-row {
+  grid-template-columns: 44px minmax(0, 1fr) 40px minmax(0, 1fr) 60px minmax(0, 1fr);
+  gap: 10px;
+  padding: 4px 0;
+}
+
+.tv-rows.is-crowded .tv-row + .tv-row {
+  border-top: 0;
+}
+
+.tv-rows.is-crowded .tv-row:nth-child(n + 3) {
+  border-top: 2px dashed var(--stitch);
+}
+
+.tv-rows.is-crowded .tv-row__name,
+.tv-rows.is-crowded .tv-row__points,
+.tv-rows.is-crowded .tv-row__total {
+  font-size: 1.25rem;
+}
+
+.tv-rows.is-crowded .tv-row__detail {
+  font-size: 1.125rem;
+}
+
+.tv-shelves.is-crowded {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+
+.tv-shelves.is-crowded .tv-shelf {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 8px 0;
+}
+
+.tv-shelves.is-crowded .tv-shelf + .tv-shelf {
+  border-top: 0;
+}
+
+.tv-shelves.is-crowded .tv-shelf:nth-child(n + 3) {
+  border-top: 2px dashed var(--stitch);
+}
+
+.tv-shelves.is-crowded .tv-shelf__name {
+  white-space: normal;
+  font-size: 1.25rem;
+}
+
+.tv-shelves.is-crowded .tv-shelf__gifts {
+  justify-content: flex-start;
+  padding-left: 40px;
+}
+
+.tv-shelves.is-crowded .tv-shelf__gifts img,
+.tv-shelves.is-crowded .tv-shelf__gifts svg {
+  width: 40px;
+  height: 40px;
+}
+
+/* --------------------------------------------------------------------------
+   A window narrower than a television: one column, and the page may scroll
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  .tv-root {
+    height: auto;
+    overflow: visible;
+  }
+
+  .tv-header {
+    padding-left: 150px;
+  }
+
+  .tv-status {
+    padding-left: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   The box on the sheet
+   Nobody touches it, so it is simply bigger, and its type follows the sheet,
+   not the phone.
+   -------------------------------------------------------------------------- */
+
+
+.blindbox--tv,
+.blindbox--tv.blindbox--compact,
+.blindbox--tv.blindbox--peel {
+  --gb-w: clamp(320px, 31vw, 410px);
+}
+
+.blindbox--tv.blindbox--open {
+  --gb-w: clamp(280px, 25vw, 320px);
+  margin-top: calc(var(--gb-w) * 0.17);
+}
+
+.blindbox--tv .gb-tag {
+  padding: 16px 20px 18px 40px;
+}
+
+.blindbox--tv .gb-tag::after {
+  left: 17px;
+  top: 25px;
+  width: 12px;
+  height: 12px;
+}
+
+.blindbox--tv .gb-tag__thread {
+  left: 22px;
+  height: 70px;
+}
+
+.blindbox--tv .gb-tag__series,
+.blindbox--tv .gb-tag__head .postmark-stamp {
+  font-size: 19px;
+}
+
+.blindbox--tv .gb-tag__facts {
+  font-size: 20px;
+}
+
+.blindbox--tv .gb-tag__scale {
+  gap: 10px;
+  margin: 6px 0 4px;
+  font-size: 18px;
+}
+
+.blindbox--tv .gb-tag__scale-bar {
+  height: 12px;
+}
+
+.blindbox--tv .gb-tag__scale-mark {
+  width: 22px;
+  height: 22px;
+  border-width: 3px;
+}
+
+.blindbox--tv .gb-tag__scale-value {
+  font-size: 24px;
+}
+
+.blindbox--tv .gb-tag__clue {
+  margin-top: 4px;
+  font-size: 27px;
+}
+
+.blindbox--tv .gb-strip {
+  font-size: 22px;
+}
+
+.blindbox--tv .gb-strip__tab {
+  width: 44px;
+  height: 44px;
+}
+
+.blindbox--tv .gb-chip {
+  top: 0;
+  font-size: 22px;
+  padding: 10px 24px 12px;
+}
+
+.blindbox--tv .bb-reveal__name {
+  font-size: 2.125rem;
+}
+
+/* From a sofa the name is enough; the joke is on every phone. */
+.blindbox--tv .bb-reveal__tag {
+  display: none;
+}
+
+.blindbox--tv .rarity-badge {
+  font-size: 1.125rem;
+  padding: 6px 18px 7px;
+}
+
+.blindbox--tv .snatch-stamp {
+  font-size: 1.625rem;
+  padding: 14px 24px 16px;
+}
+
+.blindbox--tv .gb-snatch {
+  right: -10%;
+  bottom: 30%;
+}
+
+
+/* -- The gift on its owner's row, and its flight when it changes hands ------- */
+.tv-row__slot {
+  display: block;
+  aspect-ratio: 1;
+}
+
+.tv-row__slot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 4px rgba(40, 28, 14, 0.28));
+}
+
+.tv-row__slot img.is-first {
+  animation: bid-show 320ms var(--ease-out-back) calc(var(--at, 0ms) + 380ms) both;
+}
+
+.tv-row__slot img.is-landed {
+  animation: gift-burst 520ms var(--ease-spring) both;
+}
+
+.tv-row .tv-row__points,
+.tv-row .tv-row__total {
+  animation: bid-score-in 260ms ease-out calc(var(--at, 0ms) + 320ms) both;
+}
+
+.tv-row.is-top::before {
+  content: "";
+  position: absolute;
+  inset: 0 -12px;
+  z-index: -1;
+  border-radius: 14px;
+  animation: bid-top-glow 1100ms ease-out calc(var(--at, 0ms) + 150ms) both;
+}
+
+.tv-row.is-hit {
+  animation: row-hit 420ms ease-in-out both;
+}
+
+.tv-row.is-hit::after {
+  content: "";
+  position: absolute;
+  inset: 0 -12px;
+  z-index: -1;
+  border-radius: 14px;
+  animation: row-hit-flash 700ms ease-out both;
+}
+
+@keyframes row-hit-flash {
+  0% {
+    background-color: rgba(214, 74, 52, 0.38);
+  }
+  100% {
+    background-color: rgba(214, 74, 52, 0);
+  }
+}
+
+.tv-flight {
+  position: absolute;
+  z-index: 5;
+  width: 52px;
+  pointer-events: none;
+  animation: fly-x 950ms cubic-bezier(0.45, 0, 0.55, 1) both;
+}
+
+.tv-rows.is-crowded ~ .tv-flight {
+  width: 40px;
+}
+
+.tv-flight__arc {
+  display: block;
+  animation: fly-y 950ms cubic-bezier(0.3, 0, 0.4, 1) both;
+}
+
+.tv-flight img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 8px rgba(40, 28, 14, 0.35));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tv-row__slot img.is-first,
+  .tv-row__slot img.is-landed,
+  .tv-row .tv-row__points,
+  .tv-row .tv-row__total,
+  .tv-row.is-top::before,
+  .tv-row.is-hit {
+    animation: none;
+  }
+}
+
+
+/* The reveal's verdict stays on two lines, so the bids below always fit the screen. */
+.tv-outcome .tv-headline {
+  font-size: 2.5rem;
+}
+
+.tv-outcome .tv-outcome__mascot {
+  width: 112px;
+}
+
+/* Four at the table: slimmer rows. */
+.tv-rows.is-four .tv-row {
+  padding: 2px 0;
+}
+
+/* The roster: whoever is shaking jiggles with the box, and their dots fill. */
+.tv-tile .shake-dots {
+  margin-left: 0;
+}
+
+.shake-dots--tv {
+  gap: 6px;
+}
+
+.shake-dots--tv i {
+  width: 12px;
+  height: 12px;
+  border-width: 2px;
+}
+
+.tv-tile.is-shaking .fig {
+  animation: box-shake var(--shake-ms, 460ms) linear infinite;
+}
+
+/* The name keeps its line; the shake dots sit under it. */
+.tv-row__name:has(.shake-dots) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+}
+
+.tv-row__label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tv-row__name .shake-dots--tv {
+  margin-left: 0;
+  gap: 4px;
+}
+
+
+
+.tv-row__name .shake-dots--tv i {
+  width: 9px;
+  height: 9px;
+}
+

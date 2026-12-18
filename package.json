@@ -1,0 +1,42 @@
+{
+  "name": "peel-and-steal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "tsx scripts/local-dev-server.ts",
+    "dev:vite": "vite",
+    "dev:netlify": "npx netlify-cli dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "assets:styleframe": "node scripts/generate-assets.mjs --styleframe",
+    "assets:generate": "node scripts/generate-assets.mjs --all",
+    "sfx:generate": "node scripts/generate-assets.mjs --sfx"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/server": "^0.1.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "uqr": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3",
+    "ws": "^8.18.2"
+  }
+}

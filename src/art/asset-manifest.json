@@ -1,0 +1,1042 @@
+{
+  "version": 1,
+  "gifts": {
+    "cast-iron-waffle-pan": {
+      "256": {
+        "avif": "/art/gifts/cast-iron-waffle-pan.758a61a3.256.avif",
+        "webp": "/art/gifts/cast-iron-waffle-pan.758a61a3.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cast-iron-waffle-pan.758a61a3.512.avif",
+        "webp": "/art/gifts/cast-iron-waffle-pan.758a61a3.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.13,
+        0.88,
+        0.739
+      ]
+    },
+    "cursed-1998-fruitcake": {
+      "256": {
+        "avif": "/art/gifts/cursed-1998-fruitcake.45cb686d.256.avif",
+        "webp": "/art/gifts/cursed-1998-fruitcake.45cb686d.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cursed-1998-fruitcake.45cb686d.512.avif",
+        "webp": "/art/gifts/cursed-1998-fruitcake.45cb686d.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.142,
+        0.88,
+        0.715
+      ]
+    },
+    "felted-wool-clogs": {
+      "256": {
+        "avif": "/art/gifts/felted-wool-clogs.daded281.256.avif",
+        "webp": "/art/gifts/felted-wool-clogs.daded281.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/felted-wool-clogs.daded281.512.avif",
+        "webp": "/art/gifts/felted-wool-clogs.daded281.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.18,
+        0.88,
+        0.639
+      ]
+    },
+    "frog-matcha-bowl": {
+      "256": {
+        "avif": "/art/gifts/frog-matcha-bowl.5c855aa6.256.avif",
+        "webp": "/art/gifts/frog-matcha-bowl.5c855aa6.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/frog-matcha-bowl.5c855aa6.512.avif",
+        "webp": "/art/gifts/frog-matcha-bowl.5c855aa6.512.webp"
+      },
+      "bounds": [
+        0.081,
+        0.06,
+        0.838,
+        0.88
+      ]
+    },
+    "magnetic-floating-moon": {
+      "256": {
+        "avif": "/art/gifts/magnetic-floating-moon.73d5d8d2.256.avif",
+        "webp": "/art/gifts/magnetic-floating-moon.73d5d8d2.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/magnetic-floating-moon.73d5d8d2.512.avif",
+        "webp": "/art/gifts/magnetic-floating-moon.73d5d8d2.512.webp"
+      },
+      "bounds": [
+        0.112,
+        0.06,
+        0.775,
+        0.88
+      ]
+    },
+    "mini-crt-clock": {
+      "256": {
+        "avif": "/art/gifts/mini-crt-clock.5ed4c6cb.256.avif",
+        "webp": "/art/gifts/mini-crt-clock.5ed4c6cb.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/mini-crt-clock.5ed4c6cb.512.avif",
+        "webp": "/art/gifts/mini-crt-clock.5ed4c6cb.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.07,
+        0.88,
+        0.859
+      ]
+    },
+    "mushroom-glass-lamp": {
+      "256": {
+        "avif": "/art/gifts/mushroom-glass-lamp.6404a4cc.256.avif",
+        "webp": "/art/gifts/mushroom-glass-lamp.6404a4cc.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/mushroom-glass-lamp.6404a4cc.512.avif",
+        "webp": "/art/gifts/mushroom-glass-lamp.6404a4cc.512.webp"
+      },
+      "bounds": [
+        0.154,
+        0.06,
+        0.692,
+        0.88
+      ]
+    },
+    "pocket-thermal-printer": {
+      "256": {
+        "avif": "/art/gifts/pocket-thermal-printer.1499f7f0.256.avif",
+        "webp": "/art/gifts/pocket-thermal-printer.1499f7f0.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/pocket-thermal-printer.1499f7f0.512.avif",
+        "webp": "/art/gifts/pocket-thermal-printer.1499f7f0.512.webp"
+      },
+      "bounds": [
+        0.069,
+        0.06,
+        0.862,
+        0.88
+      ]
+    },
+    "brass-espresso-tamper": {
+      "256": {
+        "avif": "/art/gifts/brass-espresso-tamper.3e4573f4.256.avif",
+        "webp": "/art/gifts/brass-espresso-tamper.3e4573f4.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/brass-espresso-tamper.3e4573f4.512.avif",
+        "webp": "/art/gifts/brass-espresso-tamper.3e4573f4.512.webp"
+      },
+      "bounds": [
+        0.176,
+        0.06,
+        0.648,
+        0.88
+      ]
+    },
+    "cedar-incense-cabin": {
+      "256": {
+        "avif": "/art/gifts/cedar-incense-cabin.8e70ca5b.256.avif",
+        "webp": "/art/gifts/cedar-incense-cabin.8e70ca5b.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cedar-incense-cabin.8e70ca5b.512.avif",
+        "webp": "/art/gifts/cedar-incense-cabin.8e70ca5b.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.078,
+        0.88,
+        0.844
+      ]
+    },
+    "ceramic-ramen-set": {
+      "256": {
+        "avif": "/art/gifts/ceramic-ramen-set.1c980d04.256.avif",
+        "webp": "/art/gifts/ceramic-ramen-set.1c980d04.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/ceramic-ramen-set.1c980d04.512.avif",
+        "webp": "/art/gifts/ceramic-ramen-set.1c980d04.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.112,
+        0.88,
+        0.775
+      ]
+    },
+    "chili-crisp-flight": {
+      "256": {
+        "avif": "/art/gifts/chili-crisp-flight.5e91b782.256.avif",
+        "webp": "/art/gifts/chili-crisp-flight.5e91b782.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/chili-crisp-flight.5e91b782.512.avif",
+        "webp": "/art/gifts/chili-crisp-flight.5e91b782.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.15,
+        0.88,
+        0.7
+      ]
+    },
+    "clear-cassette-player": {
+      "256": {
+        "avif": "/art/gifts/clear-cassette-player.7e819f9d.256.avif",
+        "webp": "/art/gifts/clear-cassette-player.7e819f9d.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/clear-cassette-player.7e819f9d.512.avif",
+        "webp": "/art/gifts/clear-cassette-player.7e819f9d.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.11,
+        0.88,
+        0.78
+      ]
+    },
+    "clicky-switch-keychain": {
+      "256": {
+        "avif": "/art/gifts/clicky-switch-keychain.df130220.256.avif",
+        "webp": "/art/gifts/clicky-switch-keychain.df130220.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/clicky-switch-keychain.df130220.512.avif",
+        "webp": "/art/gifts/clicky-switch-keychain.df130220.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.13,
+        0.88,
+        0.74
+      ]
+    },
+    "cursed-musical-doorbell": {
+      "256": {
+        "avif": "/art/gifts/cursed-musical-doorbell.0e7b7212.256.avif",
+        "webp": "/art/gifts/cursed-musical-doorbell.0e7b7212.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cursed-musical-doorbell.0e7b7212.512.avif",
+        "webp": "/art/gifts/cursed-musical-doorbell.0e7b7212.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.08,
+        0.88,
+        0.839
+      ]
+    },
+    "cursed-singing-bass": {
+      "256": {
+        "avif": "/art/gifts/cursed-singing-bass.4c6d25d2.256.avif",
+        "webp": "/art/gifts/cursed-singing-bass.4c6d25d2.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cursed-singing-bass.4c6d25d2.512.avif",
+        "webp": "/art/gifts/cursed-singing-bass.4c6d25d2.512.webp"
+      },
+      "bounds": [
+        0.113,
+        0.06,
+        0.773,
+        0.88
+      ]
+    },
+    "french-butter-bell": {
+      "256": {
+        "avif": "/art/gifts/french-butter-bell.1e2a7cd6.256.avif",
+        "webp": "/art/gifts/french-butter-bell.1e2a7cd6.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/french-butter-bell.1e2a7cd6.512.avif",
+        "webp": "/art/gifts/french-butter-bell.1e2a7cd6.512.webp"
+      },
+      "bounds": [
+        0.098,
+        0.06,
+        0.803,
+        0.88
+      ]
+    },
+    "hand-crank-espresso": {
+      "256": {
+        "avif": "/art/gifts/hand-crank-espresso.d2937ec7.256.avif",
+        "webp": "/art/gifts/hand-crank-espresso.d2937ec7.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/hand-crank-espresso.d2937ec7.512.avif",
+        "webp": "/art/gifts/hand-crank-espresso.d2937ec7.512.webp"
+      },
+      "bounds": [
+        0.202,
+        0.06,
+        0.595,
+        0.88
+      ]
+    },
+    "heated-foot-cloud": {
+      "256": {
+        "avif": "/art/gifts/heated-foot-cloud.3d1ead74.256.avif",
+        "webp": "/art/gifts/heated-foot-cloud.3d1ead74.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/heated-foot-cloud.3d1ead74.512.avif",
+        "webp": "/art/gifts/heated-foot-cloud.3d1ead74.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.088,
+        0.88,
+        0.824
+      ]
+    },
+    "japanese-kakigori-shaver": {
+      "256": {
+        "avif": "/art/gifts/japanese-kakigori-shaver.2173f9cd.256.avif",
+        "webp": "/art/gifts/japanese-kakigori-shaver.2173f9cd.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/japanese-kakigori-shaver.2173f9cd.512.avif",
+        "webp": "/art/gifts/japanese-kakigori-shaver.2173f9cd.512.webp"
+      },
+      "bounds": [
+        0.222,
+        0.06,
+        0.556,
+        0.88
+      ]
+    },
+    "knit-frog-beanie": {
+      "256": {
+        "avif": "/art/gifts/knit-frog-beanie.544d9823.256.avif",
+        "webp": "/art/gifts/knit-frog-beanie.544d9823.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/knit-frog-beanie.544d9823.512.avif",
+        "webp": "/art/gifts/knit-frog-beanie.544d9823.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.078,
+        0.88,
+        0.844
+      ]
+    },
+    "ladybug-desk-vacuum": {
+      "256": {
+        "avif": "/art/gifts/ladybug-desk-vacuum.7e1ff3ef.256.avif",
+        "webp": "/art/gifts/ladybug-desk-vacuum.7e1ff3ef.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/ladybug-desk-vacuum.7e1ff3ef.512.avif",
+        "webp": "/art/gifts/ladybug-desk-vacuum.7e1ff3ef.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.125,
+        0.88,
+        0.75
+      ]
+    },
+    "laser-pizza-cutter": {
+      "256": {
+        "avif": "/art/gifts/laser-pizza-cutter.2962289f.256.avif",
+        "webp": "/art/gifts/laser-pizza-cutter.2962289f.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/laser-pizza-cutter.2962289f.512.avif",
+        "webp": "/art/gifts/laser-pizza-cutter.2962289f.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.148,
+        0.88,
+        0.703
+      ]
+    },
+    "moss-terrarium-lamp": {
+      "256": {
+        "avif": "/art/gifts/moss-terrarium-lamp.1402387c.256.avif",
+        "webp": "/art/gifts/moss-terrarium-lamp.1402387c.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/moss-terrarium-lamp.1402387c.512.avif",
+        "webp": "/art/gifts/moss-terrarium-lamp.1402387c.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.093,
+        0.88,
+        0.813
+      ]
+    },
+    "petrichor-rain-candle": {
+      "256": {
+        "avif": "/art/gifts/petrichor-rain-candle.ea5be0e3.256.avif",
+        "webp": "/art/gifts/petrichor-rain-candle.ea5be0e3.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/petrichor-rain-candle.ea5be0e3.512.avif",
+        "webp": "/art/gifts/petrichor-rain-candle.ea5be0e3.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.147,
+        0.88,
+        0.706
+      ]
+    },
+    "pixel-matrix-frame": {
+      "256": {
+        "avif": "/art/gifts/pixel-matrix-frame.149afef0.256.avif",
+        "webp": "/art/gifts/pixel-matrix-frame.149afef0.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/pixel-matrix-frame.149afef0.512.avif",
+        "webp": "/art/gifts/pixel-matrix-frame.149afef0.512.webp"
+      },
+      "bounds": [
+        0.064,
+        0.06,
+        0.872,
+        0.88
+      ]
+    },
+    "pocket-burr-grinder": {
+      "256": {
+        "avif": "/art/gifts/pocket-burr-grinder.bdbf9582.256.avif",
+        "webp": "/art/gifts/pocket-burr-grinder.bdbf9582.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/pocket-burr-grinder.bdbf9582.512.avif",
+        "webp": "/art/gifts/pocket-burr-grinder.bdbf9582.512.webp"
+      },
+      "bounds": [
+        0.251,
+        0.06,
+        0.498,
+        0.88
+      ]
+    },
+    "pocket-synth-box": {
+      "256": {
+        "avif": "/art/gifts/pocket-synth-box.889161f4.256.avif",
+        "webp": "/art/gifts/pocket-synth-box.889161f4.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/pocket-synth-box.889161f4.512.avif",
+        "webp": "/art/gifts/pocket-synth-box.889161f4.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.146,
+        0.88,
+        0.708
+      ]
+    },
+    "tabletop-fire-bowl": {
+      "256": {
+        "avif": "/art/gifts/tabletop-fire-bowl.58c7b43f.256.avif",
+        "webp": "/art/gifts/tabletop-fire-bowl.58c7b43f.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/tabletop-fire-bowl.58c7b43f.512.avif",
+        "webp": "/art/gifts/tabletop-fire-bowl.58c7b43f.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.085,
+        0.88,
+        0.829
+      ]
+    },
+    "tiny-palm-drone": {
+      "256": {
+        "avif": "/art/gifts/tiny-palm-drone.95b513f7.256.avif",
+        "webp": "/art/gifts/tiny-palm-drone.95b513f7.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/tiny-palm-drone.95b513f7.512.avif",
+        "webp": "/art/gifts/tiny-palm-drone.95b513f7.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.254,
+        0.88,
+        0.491
+      ]
+    },
+    "truffle-honey-trio": {
+      "256": {
+        "avif": "/art/gifts/truffle-honey-trio.0b4fdfcd.256.avif",
+        "webp": "/art/gifts/truffle-honey-trio.0b4fdfcd.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/truffle-honey-trio.0b4fdfcd.512.avif",
+        "webp": "/art/gifts/truffle-honey-trio.0b4fdfcd.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.18,
+        0.88,
+        0.64
+      ]
+    },
+    "vintage-point-shoot": {
+      "256": {
+        "avif": "/art/gifts/vintage-point-shoot.cc1d9c77.256.avif",
+        "webp": "/art/gifts/vintage-point-shoot.cc1d9c77.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/vintage-point-shoot.cc1d9c77.512.avif",
+        "webp": "/art/gifts/vintage-point-shoot.cc1d9c77.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.122,
+        0.88,
+        0.756
+      ]
+    },
+    "waffle-linen-robe": {
+      "256": {
+        "avif": "/art/gifts/waffle-linen-robe.441e0e64.256.avif",
+        "webp": "/art/gifts/waffle-linen-robe.441e0e64.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/waffle-linen-robe.441e0e64.512.avif",
+        "webp": "/art/gifts/waffle-linen-robe.441e0e64.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.122,
+        0.88,
+        0.756
+      ]
+    },
+    "weighted-lavender-mask": {
+      "256": {
+        "avif": "/art/gifts/weighted-lavender-mask.c35aa9d2.256.avif",
+        "webp": "/art/gifts/weighted-lavender-mask.c35aa9d2.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/weighted-lavender-mask.c35aa9d2.512.avif",
+        "webp": "/art/gifts/weighted-lavender-mask.c35aa9d2.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.196,
+        0.88,
+        0.607
+      ]
+    },
+    "artisan-hot-cocoa-block": {
+      "256": {
+        "avif": "/art/gifts/artisan-hot-cocoa-block.0ea659f6.256.avif",
+        "webp": "/art/gifts/artisan-hot-cocoa-block.0ea659f6.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/artisan-hot-cocoa-block.0ea659f6.512.avif",
+        "webp": "/art/gifts/artisan-hot-cocoa-block.0ea659f6.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.06,
+        0.879,
+        0.88
+      ]
+    },
+    "cursed-hotel-soaps": {
+      "256": {
+        "avif": "/art/gifts/cursed-hotel-soaps.7a64e681.256.avif",
+        "webp": "/art/gifts/cursed-hotel-soaps.7a64e681.256.webp"
+      },
+      "512": {
+        "avif": "/art/gifts/cursed-hotel-soaps.7a64e681.512.avif",
+        "webp": "/art/gifts/cursed-hotel-soaps.7a64e681.512.webp"
+      },
+      "bounds": [
+        0.062,
+        0.06,
+        0.876,
+        0.88
+      ]
+    }
+  },
+  "avatars": {
+    "mochi-cat": {
+      "256": {
+        "avif": "/art/avatars/mochi-cat.494a74ed.256.avif",
+        "webp": "/art/avatars/mochi-cat.494a74ed.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/mochi-cat.494a74ed.512.avif",
+        "webp": "/art/avatars/mochi-cat.494a74ed.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.08,
+        0.88,
+        0.839
+      ]
+    },
+    "puffer-fox": {
+      "256": {
+        "avif": "/art/avatars/puffer-fox.b0c60959.256.avif",
+        "webp": "/art/avatars/puffer-fox.b0c60959.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/puffer-fox.b0c60959.512.avif",
+        "webp": "/art/avatars/puffer-fox.b0c60959.512.webp"
+      },
+      "bounds": [
+        0.09,
+        0.06,
+        0.819,
+        0.88
+      ]
+    },
+    "tin-robot": {
+      "256": {
+        "avif": "/art/avatars/tin-robot.be3a527c.256.avif",
+        "webp": "/art/avatars/tin-robot.be3a527c.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/tin-robot.be3a527c.512.avif",
+        "webp": "/art/avatars/tin-robot.be3a527c.512.webp"
+      },
+      "bounds": [
+        0.151,
+        0.06,
+        0.698,
+        0.88
+      ]
+    },
+    "bonsai-ghost": {
+      "256": {
+        "avif": "/art/avatars/bonsai-ghost.bc8029d1.256.avif",
+        "webp": "/art/avatars/bonsai-ghost.bc8029d1.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/bonsai-ghost.bc8029d1.512.avif",
+        "webp": "/art/avatars/bonsai-ghost.bc8029d1.512.webp"
+      },
+      "bounds": [
+        0.192,
+        0.06,
+        0.615,
+        0.88
+      ]
+    },
+    "ceramic-frog": {
+      "256": {
+        "avif": "/art/avatars/ceramic-frog.f3e09814.256.avif",
+        "webp": "/art/avatars/ceramic-frog.f3e09814.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/ceramic-frog.f3e09814.512.avif",
+        "webp": "/art/avatars/ceramic-frog.f3e09814.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.132,
+        0.88,
+        0.736
+      ]
+    },
+    "cloud-bunny": {
+      "256": {
+        "avif": "/art/avatars/cloud-bunny.e7a6aaea.256.avif",
+        "webp": "/art/avatars/cloud-bunny.e7a6aaea.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/cloud-bunny.e7a6aaea.512.avif",
+        "webp": "/art/avatars/cloud-bunny.e7a6aaea.512.webp"
+      },
+      "bounds": [
+        0.125,
+        0.06,
+        0.75,
+        0.88
+      ]
+    },
+    "matcha-bear": {
+      "256": {
+        "avif": "/art/avatars/matcha-bear.19858adf.256.avif",
+        "webp": "/art/avatars/matcha-bear.19858adf.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/matcha-bear.19858adf.512.avif",
+        "webp": "/art/avatars/matcha-bear.19858adf.512.webp"
+      },
+      "bounds": [
+        0.172,
+        0.06,
+        0.656,
+        0.88
+      ]
+    },
+    "yuzu-duck": {
+      "256": {
+        "avif": "/art/avatars/yuzu-duck.f1fd8e21.256.avif",
+        "webp": "/art/avatars/yuzu-duck.f1fd8e21.256.webp"
+      },
+      "512": {
+        "avif": "/art/avatars/yuzu-duck.f1fd8e21.512.avif",
+        "webp": "/art/avatars/yuzu-duck.f1fd8e21.512.webp"
+      },
+      "bounds": [
+        0.063,
+        0.06,
+        0.874,
+        0.88
+      ]
+    }
+  },
+  "sfx": {
+    "tap": "/sfx/tap.0f597921.mp3",
+    "tick": "/sfx/tick.26becb14.mp3",
+    "shake": "/sfx/shake.152ccaa5.mp3",
+    "peel": "/sfx/peel.5a546563.mp3",
+    "pop": "/sfx/pop.83dcd1f4.mp3",
+    "snatch": "/sfx/snatch.5628396e.mp3",
+    "cursed": "/sfx/cursed.9fa7e968.mp3",
+    "chase": "/sfx/chase.56a8572a.mp3",
+    "star": "/sfx/star.252aa357.mp3",
+    "point": "/sfx/point.070b0769.mp3",
+    "fanfare": "/sfx/fanfare.203a00d4.mp3"
+  },
+  "scenes": {
+    "box-cobalt-closed": {
+      "256": {
+        "avif": "/art/scenes/box-cobalt-closed.43682109.256.avif",
+        "webp": "/art/scenes/box-cobalt-closed.43682109.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-cobalt-closed.43682109.512.avif",
+        "webp": "/art/scenes/box-cobalt-closed.43682109.512.webp"
+      },
+      "bounds": [
+        0.106,
+        0.06,
+        0.788,
+        0.88
+      ]
+    },
+    "box-cobalt-open": {
+      "256": {
+        "avif": "/art/scenes/box-cobalt-open.e70cdfb3.256.avif",
+        "webp": "/art/scenes/box-cobalt-open.e70cdfb3.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-cobalt-open.e70cdfb3.512.avif",
+        "webp": "/art/scenes/box-cobalt-open.e70cdfb3.512.webp"
+      },
+      "bounds": [
+        0.078,
+        0.06,
+        0.844,
+        0.88
+      ]
+    },
+    "box-pine-closed": {
+      "256": {
+        "avif": "/art/scenes/box-pine-closed.fa55e834.256.avif",
+        "webp": "/art/scenes/box-pine-closed.fa55e834.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-pine-closed.fa55e834.512.avif",
+        "webp": "/art/scenes/box-pine-closed.fa55e834.512.webp"
+      },
+      "bounds": [
+        0.106,
+        0.06,
+        0.788,
+        0.88
+      ]
+    },
+    "box-pine-open": {
+      "256": {
+        "avif": "/art/scenes/box-pine-open.bd7c2c3f.256.avif",
+        "webp": "/art/scenes/box-pine-open.bd7c2c3f.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-pine-open.bd7c2c3f.512.avif",
+        "webp": "/art/scenes/box-pine-open.bd7c2c3f.512.webp"
+      },
+      "bounds": [
+        0.078,
+        0.06,
+        0.844,
+        0.88
+      ]
+    },
+    "box-plum-closed": {
+      "256": {
+        "avif": "/art/scenes/box-plum-closed.65bd8ca3.256.avif",
+        "webp": "/art/scenes/box-plum-closed.65bd8ca3.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-plum-closed.65bd8ca3.512.avif",
+        "webp": "/art/scenes/box-plum-closed.65bd8ca3.512.webp"
+      },
+      "bounds": [
+        0.106,
+        0.06,
+        0.788,
+        0.88
+      ]
+    },
+    "box-plum-open": {
+      "256": {
+        "avif": "/art/scenes/box-plum-open.a09de11b.256.avif",
+        "webp": "/art/scenes/box-plum-open.a09de11b.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-plum-open.a09de11b.512.avif",
+        "webp": "/art/scenes/box-plum-open.a09de11b.512.webp"
+      },
+      "bounds": [
+        0.078,
+        0.06,
+        0.844,
+        0.88
+      ]
+    },
+    "box-vermilion-closed": {
+      "256": {
+        "avif": "/art/scenes/box-vermilion-closed.5a429bb5.256.avif",
+        "webp": "/art/scenes/box-vermilion-closed.5a429bb5.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-vermilion-closed.5a429bb5.512.avif",
+        "webp": "/art/scenes/box-vermilion-closed.5a429bb5.512.webp"
+      },
+      "bounds": [
+        0.105,
+        0.06,
+        0.789,
+        0.88
+      ]
+    },
+    "box-vermilion-open": {
+      "256": {
+        "avif": "/art/scenes/box-vermilion-open.0a327937.256.avif",
+        "webp": "/art/scenes/box-vermilion-open.0a327937.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/box-vermilion-open.0a327937.512.avif",
+        "webp": "/art/scenes/box-vermilion-open.0a327937.512.webp"
+      },
+      "bounds": [
+        0.077,
+        0.06,
+        0.845,
+        0.88
+      ]
+    },
+    "hero-raccoon-peek": {
+      "256": {
+        "avif": "/art/scenes/hero-raccoon-peek.ebaa4767.256.avif",
+        "webp": "/art/scenes/hero-raccoon-peek.ebaa4767.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/hero-raccoon-peek.ebaa4767.512.avif",
+        "webp": "/art/scenes/hero-raccoon-peek.ebaa4767.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.061,
+        0.88,
+        0.877
+      ]
+    },
+    "logo-wordmark": {
+      "256": {
+        "avif": "/art/scenes/logo-wordmark.822dced6.256.avif",
+        "webp": "/art/scenes/logo-wordmark.822dced6.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/logo-wordmark.822dced6.512.avif",
+        "webp": "/art/scenes/logo-wordmark.822dced6.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.428,
+        0.88,
+        0.144
+      ]
+    },
+    "mascot-cheer": {
+      "256": {
+        "avif": "/art/scenes/mascot-cheer.9835e187.256.avif",
+        "webp": "/art/scenes/mascot-cheer.9835e187.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/mascot-cheer.9835e187.512.avif",
+        "webp": "/art/scenes/mascot-cheer.9835e187.512.webp"
+      },
+      "bounds": [
+        0.079,
+        0.06,
+        0.842,
+        0.88
+      ]
+    },
+    "mascot-hello": {
+      "256": {
+        "avif": "/art/scenes/mascot-hello.d5a43c96.256.avif",
+        "webp": "/art/scenes/mascot-hello.d5a43c96.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/mascot-hello.d5a43c96.512.avif",
+        "webp": "/art/scenes/mascot-hello.d5a43c96.512.webp"
+      },
+      "bounds": [
+        0.08,
+        0.06,
+        0.84,
+        0.88
+      ]
+    },
+    "mascot-sneak": {
+      "256": {
+        "avif": "/art/scenes/mascot-sneak.10533fb8.256.avif",
+        "webp": "/art/scenes/mascot-sneak.10533fb8.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/mascot-sneak.10533fb8.512.avif",
+        "webp": "/art/scenes/mascot-sneak.10533fb8.512.webp"
+      },
+      "bounds": [
+        0.09,
+        0.06,
+        0.82,
+        0.88
+      ]
+    },
+    "orn-bell": {
+      "256": {
+        "avif": "/art/scenes/orn-bell.a6df0a1e.256.avif",
+        "webp": "/art/scenes/orn-bell.a6df0a1e.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/orn-bell.a6df0a1e.512.avif",
+        "webp": "/art/scenes/orn-bell.a6df0a1e.512.webp"
+      },
+      "bounds": [
+        0.156,
+        0.06,
+        0.687,
+        0.88
+      ]
+    },
+    "orn-holly": {
+      "256": {
+        "avif": "/art/scenes/orn-holly.b5a1e50c.256.avif",
+        "webp": "/art/scenes/orn-holly.b5a1e50c.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/orn-holly.b5a1e50c.512.avif",
+        "webp": "/art/scenes/orn-holly.b5a1e50c.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.101,
+        0.88,
+        0.797
+      ]
+    },
+    "orn-santa-hat": {
+      "256": {
+        "avif": "/art/scenes/orn-santa-hat.e6c5f61a.256.avif",
+        "webp": "/art/scenes/orn-santa-hat.e6c5f61a.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/orn-santa-hat.e6c5f61a.512.avif",
+        "webp": "/art/scenes/orn-santa-hat.e6c5f61a.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.133,
+        0.88,
+        0.734
+      ]
+    },
+    "orn-snowflake": {
+      "256": {
+        "avif": "/art/scenes/orn-snowflake.7e772d3b.256.avif",
+        "webp": "/art/scenes/orn-snowflake.7e772d3b.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/orn-snowflake.7e772d3b.512.avif",
+        "webp": "/art/scenes/orn-snowflake.7e772d3b.512.webp"
+      },
+      "bounds": [
+        0.093,
+        0.06,
+        0.813,
+        0.88
+      ]
+    },
+    "orn-star": {
+      "256": {
+        "avif": "/art/scenes/orn-star.1f7a8ede.256.avif",
+        "webp": "/art/scenes/orn-star.1f7a8ede.256.webp"
+      },
+      "512": {
+        "avif": "/art/scenes/orn-star.1f7a8ede.512.avif",
+        "webp": "/art/scenes/orn-star.1f7a8ede.512.webp"
+      },
+      "bounds": [
+        0.06,
+        0.073,
+        0.88,
+        0.853
+      ]
+    }
+  },
+  "layers": {
+    "hero-base": {
+      "512": {
+        "avif": "/art/layers/hero-base.573f92b4.512.avif",
+        "webp": "/art/layers/hero-base.573f92b4.512.webp"
+      },
+      "1024": {
+        "avif": "/art/layers/hero-base.573f92b4.1024.avif",
+        "webp": "/art/layers/hero-base.573f92b4.1024.webp"
+      }
+    },
+    "hero-lid": {
+      "512": {
+        "avif": "/art/layers/hero-lid.6c01e3aa.512.avif",
+        "webp": "/art/layers/hero-lid.6c01e3aa.512.webp"
+      },
+      "1024": {
+        "avif": "/art/layers/hero-lid.6c01e3aa.1024.avif",
+        "webp": "/art/layers/hero-lid.6c01e3aa.1024.webp"
+      }
+    }
+  },
+  "textures": {
+    "paper-texture": {
+      "webp": "/art/textures/paper-texture.1eef8498.webp",
+      "avif": "/art/textures/paper-texture.1eef8498.avif"
+    }
+  }
+}

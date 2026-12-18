@@ -1,0 +1,1326 @@
+/* ==========================================================================
+   PEEL & STEAL — Game screens: Round, Peel, Reveal, End
+   Layout only. Buttons, pills, cards, the brand, the receipt and the gift box
+   are primitives in craft.css; motion lives in animations.css.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Header tools: the round / timer pills sit at the right end of the row under
+   the brand mark (the row itself is BrandHeader's).
+   -------------------------------------------------------------------------- */
+
+.brand-header__tools-end {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  margin-left: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Round: shake the sealed box, then say who it is for.
+   -------------------------------------------------------------------------- */
+
+.round-body {
+  align-items: center;
+  gap: 12px;
+}
+
+/* The box sets its own width; its tag hangs off the right, so the box is
+   centred without any clipping or shrinking wrapper. */
+.round-body .blindbox,
+.peel-body .blindbox,
+.reveal-body .blindbox {
+  align-self: center;
+}
+
+/* The sealed box is the round's whole picture: on a tall phone it takes the
+   room the pick grid leaves. */
+.round-body .blindbox--compact {
+  --gb-w: clamp(262px, 70vw, 300px);
+}
+
+.round-prompt {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.round-prompt__title {
+  font-size: var(--text-headline);
+  line-height: 1.1;
+}
+
+.round-prompt__sub {
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  color: var(--ink-soft);
+  text-wrap: balance;
+}
+
+.pick-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pick-grid .player-pill {
+  gap: 8px;
+  padding: 8px 10px 9px 8px;
+  font-size: var(--text-base);
+}
+
+/* The gold sheet carries ink text; its hint line follows. */
+.pick-grid .tone-gold.player-pill .player-pill__hint {
+  color: var(--ink);
+}
+
+/* What your three shakes heard, and the one-line key to reading a box. */
+.box-read {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: -4px;
+}
+
+.box-read__shakes {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.shake-slot {
+  min-width: 82px;
+  padding: 4px 10px 5px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-align: center;
+  background: var(--paper-bright);
+  color: var(--ink-soft);
+  box-shadow: 0 1px 0 rgba(84, 56, 24, 0.25), inset 0 0 0 1.5px rgba(124, 92, 56, 0.2);
+}
+
+.shake-slot.is-empty {
+  background: transparent;
+  color: var(--ink-muted);
+  box-shadow: inset 0 0 0 1.5px rgba(124, 92, 56, 0.3);
+  border: 0;
+  font-weight: 500;
+}
+
+.shake-slot.is-sparkle {
+  background: var(--gold);
+  color: var(--ink);
+  animation: shake-heard 420ms var(--ease-out-back) both;
+}
+
+.shake-slot.is-groan {
+  background: var(--plum);
+  color: var(--cream);
+  animation: shake-heard 420ms var(--ease-out-back) both;
+}
+
+.shake-slot.is-rattle,
+.shake-slot.is-rustle,
+.shake-slot.is-clunk,
+.shake-slot.is-thud {
+  animation: shake-heard 300ms ease-out both;
+}
+
+/* The plain sounds look the way they sound: soft and light, hard, heavy and dull. */
+.shake-slot.is-rustle {
+  font-weight: 500;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.shake-slot.is-clunk {
+  color: var(--ink);
+  box-shadow: 0 1px 0 rgba(84, 56, 24, 0.3), inset 0 0 0 2px rgba(60, 42, 22, 0.55);
+}
+
+.shake-slot.is-thud {
+  font-weight: 700;
+  color: var(--cream);
+  background: #5a4632;
+  box-shadow: 0 2px 0 rgba(40, 28, 14, 0.4);
+}
+
+@keyframes shake-heard {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shake-slot { animation: none !important; }
+}
+
+.box-read__key {
+  font-size: var(--text-xs);
+  line-height: 1.35;
+  color: var(--ink-soft);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.box-read__key b {
+  color: var(--ink);
+}
+
+/* Worth on a shelf, for each kind of gift, right where you bid. */
+.worth-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 2px 0 0;
+}
+
+.worth-chip {
+  padding: 3px 10px 4px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  background: var(--paper-bright);
+  color: var(--ink-soft);
+  box-shadow: inset 0 0 0 1.5px rgba(124, 92, 56, 0.22);
+}
+
+.worth-chip b {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.worth-chip--chase {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.worth-chip--cursed {
+  background: var(--plum);
+  color: var(--cream);
+}
+
+.worth-chip--cursed b {
+  color: var(--cream);
+}
+
+.round-status {
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  color: var(--ink-soft);
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------------------------
+   Peel: tear the band off the lid.
+   -------------------------------------------------------------------------- */
+
+.peel-body {
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.peel-title {
+  font-size: var(--text-headline);
+  line-height: 1.05;
+}
+
+.peel-status {
+  max-width: 36ch;
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  color: var(--ink-soft);
+  text-wrap: balance;
+}
+
+/* --------------------------------------------------------------------------
+   Reveal: the open box, the outcome, the snatch and the picks.
+   -------------------------------------------------------------------------- */
+
+.reveal-body {
+  align-items: center;
+  gap: 10px;
+}
+
+.reveal-wait {
+  align-self: center;
+  font-size: var(--text-md);
+  color: var(--ink-soft);
+}
+
+.reveal-outcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.reveal-sneak {
+  flex: none;
+  width: 110px;
+  max-width: none;
+  height: auto;
+}
+
+.reveal-outcome__text {
+  font-size: var(--text-subhead);
+  line-height: 1.2;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+/* How close you came: a paper slip under the outcome. */
+.reveal-nearmiss {
+  max-width: 34ch;
+  padding: 6px 14px 7px;
+  border-radius: var(--radius-control, 14px);
+  font-size: var(--text-row, 0.9375rem);
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: center;
+  text-wrap: balance;
+  animation: nearmiss-in 380ms var(--ease-out-back) 500ms both;
+}
+
+.reveal-nearmiss--almost {
+  background: var(--gold);
+  color: var(--ink);
+  transform: rotate(-1.2deg);
+}
+
+.reveal-nearmiss--phew {
+  background: var(--paper-bright);
+  color: var(--plum-deep);
+  box-shadow: inset 0 0 0 1.5px rgba(118, 65, 82, 0.35);
+  transform: rotate(1deg);
+}
+
+@keyframes nearmiss-in {
+  from { opacity: 0; translate: 0 6px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-nearmiss { animation: none; }
+}
+
+.reveal-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* The gold paper star drawn on the wishlist button. */
+.btn-star {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+/* The host's action stays within reach: it sits in normal flow at the end of a
+   short page, and holds the bottom of the window while a long page scrolls.
+   While the snatch window is open there is nothing to press, so it stays in
+   flow and covers nothing. */
+.reveal-shell--host:not(.reveal-shell--locked) .screen-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  margin-right: calc(-1 * var(--safe-right));
+  margin-bottom: calc(-1 * (var(--safe-bottom) + 34px));
+  margin-left: calc(-1 * var(--safe-left));
+  padding: 34px var(--safe-right) calc(var(--safe-bottom) + 14px);
+  background: linear-gradient(
+    to bottom,
+    rgba(238, 224, 189, 0),
+    var(--paper-ground) 36%,
+    var(--paper-ground) calc(100% - var(--safe-bottom) - 14px),
+    rgba(238, 224, 189, 0)
+  );
+  pointer-events: none;
+}
+
+.reveal-shell--host .screen-footer > * {
+  pointer-events: auto;
+}
+
+.reveal-picks {
+  width: 100%;
+  margin-top: 4px; /* more room above the heading than the 8px under it */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.picks-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.picks-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  border-radius: var(--radius-control);
+  background: var(--paper-bright);
+  box-shadow: var(--shadow-contact);
+}
+
+.picks-row .fig {
+  flex: none;
+}
+
+.picks-row__main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.picks-row__name {
+  font-weight: 600;
+  font-size: var(--text-row);
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.picks-row__pick {
+  font-size: var(--text-xs);
+  line-height: 1.25;
+  color: var(--ink-soft);
+}
+
+.picks-row__scores {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.picks-row__delta {
+  font-weight: 600;
+  font-size: var(--text-row);
+  line-height: 1.1;
+  color: var(--ink-soft);
+}
+
+.picks-row__delta.is-plus {
+  color: var(--pine);
+}
+
+.picks-row__total {
+  font-size: var(--text-xs);
+  line-height: 1.2;
+  color: var(--ink-soft);
+}
+
+/* Small handsets: keep the snatch action on screen without scrolling. */
+@media (max-height: 700px) {
+  .reveal-body {
+    gap: 8px;
+  }
+
+  .reveal-body .blindbox {
+    margin-top: calc(var(--gb-w) * 0.3);
+  }
+
+  .reveal-body .bb-reveal__tag {
+    display: none;
+  }
+
+  .reveal-sneak {
+    width: 92px;
+  }
+
+  .round-body .blindbox--compact {
+    --gb-w: clamp(196px, 56vw, 214px);
+  }
+
+  .pick-grid .player-pill {
+    min-height: 54px;
+    padding: 6px 10px 8px 8px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   End: the winner, the standings, the awards, the shelves, the receipt.
+   -------------------------------------------------------------------------- */
+
+.end-body {
+  gap: 20px;
+}
+
+.winner-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.winner-mascot {
+  width: 150px;
+  max-width: none;
+  height: auto;
+}
+
+.winner-card__title {
+  font-size: var(--text-headline);
+  line-height: 1.12;
+}
+
+.winner-figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 18px;
+}
+
+.winner-fig {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.winner-fig__points {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.end-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.standings-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.standings-row {
+  display: grid;
+  grid-template-columns: 26px 40px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 12px;
+  border-radius: var(--radius-control);
+  background: var(--paper-bright);
+  box-shadow: var(--shadow-contact);
+}
+
+.standings-row.is-first {
+  background: color-mix(in srgb, var(--gold) 22%, var(--paper-bright));
+}
+
+.standings-row__rank {
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-row.is-first .standings-row__rank {
+  color: var(--gold-deep);
+}
+
+.standings-row__name {
+  font-weight: 600;
+  font-size: var(--text-row);
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.standings-row__boxes {
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.standings-row__points {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* A sewn strip of inked paper, not a button: same fill, edge and stitch. */
+.award-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 14px;
+  border-radius: var(--radius-control);
+  --peel-corner: 16px;
+  cursor: default;
+  text-align: left;
+}
+
+.award-strip__title {
+  font-weight: 500;
+  font-size: var(--text-xs);
+  line-height: 1.25;
+}
+
+.award-strip__names {
+  font-weight: 600;
+  font-size: var(--text-base);
+  line-height: 1.2;
+}
+
+.award-strip__sub {
+  font-size: var(--text-xs);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+/* Shelves are rows on the table, sewn apart, not a stack of cards. */
+.shelf-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.shelf-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 12px 2px;
+}
+
+.shelf-row + .shelf-row {
+  border-top: 2px dashed var(--stitch);
+}
+
+.shelf-row__who {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 132px;
+}
+
+.shelf-row__name {
+  font-weight: 600;
+  font-size: var(--text-row);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shelf-row__empty {
+  flex: 1 1 auto;
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.shelf-gifts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.shelf-gift {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.shelf-gift__thumb img {
+  width: 64px;
+  height: 64px;
+}
+
+/* -- The receipt ------------------------------------------------------------ */
+
+.receipt-players {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.receipt-player {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-bottom: 10px;
+  border-bottom: 2px dotted var(--stitch);
+}
+
+.receipt-player:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.receipt-player__name {
+  font-weight: 700;
+  font-size: var(--text-sm);
+}
+
+.receipt-player__label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.receipt-wishes {
+  list-style: none;
+  margin: 2px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.receipt-wish {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 0;
+}
+
+.receipt-wish__thumb img {
+  width: 44px;
+  height: 44px;
+}
+
+.receipt-wish__name {
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+
+.receipt-secret {
+  font-size: var(--text-xs);
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.receipt-insists {
+  margin-top: 3px;
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Round: a sealed box goes up for ribbons.
+   -------------------------------------------------------------------------- */
+
+.bid-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.bid-chip {
+  flex-direction: column;
+  gap: 0;
+  min-height: 60px;
+  padding: 6px 0 8px;
+  border-radius: var(--radius-control);
+  --peel-corner: 16px;
+}
+
+.bid-chip__num {
+  font-size: var(--text-headline);
+  line-height: 1;
+}
+
+.bid-chip__label {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-xs);
+  line-height: 1.2;
+}
+
+.bid-chip.is-selected {
+  outline: 3px dashed var(--gold-deep);
+  outline-offset: 3px;
+  transform: translateY(-3px);
+}
+
+.table-strip {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.table-strip .player-pill {
+  min-height: 48px;
+  gap: 8px;
+  padding: 6px 10px 7px 6px;
+  font-size: var(--text-sm);
+}
+
+/* A seat on the table strip is a label, not a button. */
+.player-pill.is-static {
+  cursor: default;
+}
+
+.player-pill.is-static:active {
+  transform: none;
+}
+
+/* --------------------------------------------------------------------------
+   Reveal and end: what a box is worth, and the till lines of the haul receipt.
+   -------------------------------------------------------------------------- */
+
+.gift-worth {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-md);
+  text-align: center;
+  color: var(--ink);
+}
+
+.gift-worth--cursed {
+  color: var(--vermilion-deep);
+}
+
+.gift-worth--chase {
+  color: var(--gold-deep);
+}
+
+.picks-row__delta.is-minus {
+  color: var(--vermilion-deep);
+}
+
+.curse-pass {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.curse-pass__title {
+  font-size: var(--text-md);
+  text-align: center;
+}
+
+.curse-pass__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.curse-pass__grid .player-pill {
+  min-height: 52px;
+  font-size: var(--text-sm);
+}
+
+.receipt-line {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.receipt-line__how {
+  display: block;
+  font-family: var(--font-mono, monospace);
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+}
+
+.receipt-line__value {
+  font-family: var(--font-mono, monospace);
+  font-weight: 700;
+}
+
+.receipt-line__value.is-minus {
+  color: var(--vermilion-deep);
+}
+
+.receipt-till {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono, monospace);
+  font-size: var(--text-sm);
+  border-top: 1px dashed var(--stitch);
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+.receipt-till--total {
+  font-weight: 700;
+  border-top: 0;
+  margin-top: 0;
+}
+
+.receipt-line .receipt-wish__thumb {
+  width: 44px;
+  height: 44px;
+}
+
+/* A phone on its side: the box on the left, the bid on the right, so the
+   chips are in view while the clock runs. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .round-shell {
+    max-width: 860px;
+  }
+
+  .round-body {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-auto-rows: min-content;
+    column-gap: 40px;
+    row-gap: 10px;
+    align-content: start;
+  }
+
+  .round-body .blindbox {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    align-self: center;
+  }
+
+  .round-body .blindbox--compact {
+    --gb-w: clamp(170px, 48vh, 220px);
+  }
+
+  .round-body > :not(.blindbox) {
+    grid-column: 2;
+  }
+}
+
+/* Narrow phones: all four worth chips on one line. */
+@media (max-width: 380px) {
+  .worth-strip {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+
+  .worth-chip {
+    padding: 3px 7px 4px;
+    font-size: var(--text-xs);
+    white-space: nowrap;
+  }
+
+  .shake-slot {
+    min-width: 72px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Tonight's series: the back of the blind box, one slot per box.
+   -------------------------------------------------------------------------- */
+
+.series-strip {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  border-radius: var(--radius-md);
+  background: var(--paper-bright);
+  box-shadow: 0 1px 0 rgba(84, 56, 24, 0.2), inset 0 0 0 1.5px rgba(124, 92, 56, 0.16);
+}
+
+.series-strip__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  font-size: var(--text-sm);
+  line-height: 1.3;
+}
+
+.series-strip__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.series-strip__count {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+}
+
+.series-strip__caption {
+  flex-basis: 100%;
+  color: var(--ink-soft);
+}
+
+.series-strip__slots {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.series-slot {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-md);
+  color: var(--ink-muted);
+}
+
+.series-slot.is-sealed {
+  background: repeating-linear-gradient(-45deg, var(--paper-deep) 0 4px, var(--paper-warm) 4px 8px);
+  box-shadow: inset 0 0 0 1.5px rgba(124, 92, 56, 0.25);
+}
+
+.series-slot.is-current {
+  background: var(--vermilion);
+  color: var(--cream);
+  animation: series-pulse 1.6s ease-in-out infinite;
+}
+
+.series-slot.is-open {
+  background: var(--paper-warm);
+  box-shadow: inset 0 0 0 1.5px rgba(124, 92, 56, 0.2);
+  animation: series-pop 420ms var(--ease-out-back) both;
+}
+
+.series-slot.is-open img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.series-slot.is-open.rarity-chase {
+  background: var(--gold);
+  box-shadow: inset 0 0 0 2.5px var(--gold-deep);
+}
+
+.series-slot.is-open.rarity-cursed {
+  background: var(--plum);
+  box-shadow: inset 0 0 0 2.5px var(--plum-deep);
+}
+
+@keyframes series-pop {
+  from { transform: scale(0.5) rotate(-8deg); opacity: 0; }
+  to { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+@keyframes series-pulse {
+  50% { transform: scale(0.9); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .series-slot { animation: none !important; }
+}
+
+/* On the shared screen the strip sits in the right column, larger. */
+.series-strip--tv {
+  padding: 14px 18px 16px;
+  gap: 10px;
+}
+
+.series-strip--tv .series-strip__head {
+  font-size: 20px;
+}
+
+.series-strip--tv .series-strip__count {
+  font-size: 18px;
+}
+
+.series-strip--tv .series-slot {
+  font-size: 24px;
+  border-radius: 12px;
+}
+
+/* One line of words and one row of slots, so the bids below keep their room. */
+.series-strip--tv .series-strip__head {
+  flex-wrap: nowrap;
+}
+
+.series-strip--tv .series-strip__caption {
+  flex-basis: auto;
+  margin-left: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.series-strip--tv .series-strip__slots {
+  grid-template-columns: repeat(8, 52px);
+  justify-content: space-between;
+}
+
+/* --------------------------------------------------------------------------
+   Your night: swipeable story cards on the end screen.
+   -------------------------------------------------------------------------- */
+
+.your-night {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.your-night__cards {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 78%;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  list-style: none;
+  margin: 0 calc(-1 * var(--safe-right));
+  padding: 4px var(--safe-right) 10px;
+  scrollbar-width: none;
+}
+
+.your-night__cards::-webkit-scrollbar {
+  display: none;
+}
+
+.story-card {
+  position: relative;
+  scroll-snap-align: center;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 18px 18px 20px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  background: var(--paper-bright);
+  color: var(--ink);
+  box-shadow: 0 2px 0 rgba(84, 56, 24, 0.25), 0 10px 22px -12px rgba(58, 42, 28, 0.45);
+}
+
+.story-card:nth-child(odd) { rotate: -0.8deg; }
+.story-card:nth-child(even) { rotate: 0.8deg; }
+
+.story-card__count {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.story-card__kicker {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.story-card__title {
+  font-size: var(--text-headline);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.story-card__art {
+  width: 120px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+}
+
+.story-card__art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgba(58, 42, 28, 0.3));
+}
+
+.story-card__body {
+  font-size: var(--text-base);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.story-card--gold { background: var(--gold); }
+.story-card--pine { background: var(--pine); color: var(--cream); }
+.story-card--plum { background: var(--plum); color: var(--cream); }
+.story-card--vermilion { background: var(--vermilion); color: var(--cream); }
+.story-card--cobalt { background: var(--cobalt); color: var(--cream); }
+
+@media (prefers-reduced-motion: reduce) {
+  .your-night__cards { scroll-behavior: auto; }
+}
+
+/* On the end screen the confetti falls behind the paper, so it never covers a
+   name, a score or a story card. */
+.end-shell .confetti-canvas {
+  z-index: var(--z-ornaments);
+}
+
+.end-shell .end-body {
+  position: relative;
+  z-index: var(--z-content);
+}
+
+
+/* -- The reveal's beat: light, then the gift, then what it means ------------- */
+.reveal-late {
+  animation: rise-in 420ms var(--ease-out) 1000ms both;
+}
+
+/* -- The showdown: each bid turns over like a card, the top one last --------- */
+.picks-row {
+  position: relative;
+}
+
+.bid-flip {
+  display: inline-grid;
+  perspective: 320px;
+}
+
+.bid-flip > span {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+}
+
+.bid-flip__back {
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  animation: bid-hide 160ms ease-in var(--at, 0ms) both;
+}
+
+.bid-flip__face {
+  animation: bid-show 300ms var(--ease-out-back) calc(var(--at, 0ms) + 150ms) both;
+}
+
+.picks-row .picks-row__scores {
+  animation: bid-score-in 260ms ease-out calc(var(--at, 0ms) + 320ms) both;
+}
+
+.picks-row.is-top::before {
+  content: "";
+  position: absolute;
+  inset: 2px -8px;
+  z-index: -1;
+  border-radius: 12px;
+  animation: bid-top-glow 1100ms ease-out calc(var(--at, 0ms) + 150ms) both;
+}
+
+@keyframes bid-top-glow {
+  0% {
+    background-color: rgba(255, 204, 82, 0);
+  }
+  30% {
+    background-color: rgba(255, 204, 82, 0.42);
+  }
+  100% {
+    background-color: rgba(255, 204, 82, 0.16);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-late,
+  .bid-flip__face,
+  .picks-row .picks-row__scores,
+  .picks-row.is-top::before {
+    animation: none;
+  }
+
+  .bid-flip__back {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   First game: one plain line at each new step, on a strip of gold paper cut
+   with notched ends, pinned by a paper star. Grain and a tinted contact
+   shadow make it a sheet on the table, not a page banner.
+   -------------------------------------------------------------------------- */
+.coach-line {
+  margin: 0;
+  padding: 7px 26px 7px 34px;
+  background-color: #f0cd84;
+  background-image: var(--paper-grain), var(--paper-sheen);
+  background-size: 220px 220px, 100% 100%;
+  background-blend-mode: soft-light, normal;
+  /* Swallowtail cuts at both ends, like ribbon trimmed with scissors. */
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%);
+  filter: drop-shadow(0 2px 1.5px rgba(120, 78, 22, 0.32));
+  transform: rotate(-1.2deg);
+  color: var(--ink);
+  font-size: var(--text-sm);
+  line-height: 1.3;
+  text-align: left;
+  text-wrap: pretty;
+}
+
+/* The clip would cut the star, so the star sits on a wrapper outside it. */
+.coach-slip {
+  position: relative;
+  width: fit-content;
+  max-width: min(100%, 40ch);
+  margin: 8px auto 2px;
+}
+
+.coach-slip__star {
+  position: absolute;
+  z-index: 1;
+  top: -6px;
+  left: -8px;
+  width: 30px;
+  height: auto;
+  transform: rotate(-14deg);
+  filter: drop-shadow(0 3px 2px rgba(84, 56, 24, 0.3));
+  pointer-events: none;
+}

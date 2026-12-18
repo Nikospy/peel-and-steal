@@ -1,0 +1,735 @@
+{
+  "note": "Where every picture in the game came from. Installed file names carry the first 8 characters of the source's SHA-256, so each shipped file resolves to one entry here.",
+  "generated": 65,
+  "derived": 7,
+  "entries": [
+    {
+      "id": "artisan-hot-cocoa-block",
+      "kind": "gift",
+      "source": "art-source/gifts/artisan-hot-cocoa-block.png",
+      "sourceSha256": "0ea659f6fd11fb2e8c60bb3e5e5a3a124d59824d6fbe8a140364017eda19c59f",
+      "installedAs": "/art/gifts/artisan-hot-cocoa-block.0ea659f6.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "Spiced hot cocoa melting cubes: a small stack of chunky dark chocolate-brown paper cubes with cream paper flecks of sea salt, a cinnamon stick of rolled kraft paper and a vermilion paper ribbon, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "brass-espresso-tamper",
+      "kind": "gift",
+      "source": "art-source/gifts/brass-espresso-tamper.png",
+      "sourceSha256": "3e4573f4feeac95ec29c276cbeee44460b8f3c7861a1a1dfb6f832b93c6914e3",
+      "installedAs": "/art/gifts/brass-espresso-tamper.3e4573f4.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A solid brass espresso tamper: a short turned walnut-brown paper handle on top of a flat round butter-gold paper base, standing upright, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cast-iron-waffle-pan",
+      "kind": "gift",
+      "source": "art-source/gifts/cast-iron-waffle-pan.png",
+      "sourceSha256": "758a61a3101f9b6fc3aa6d7d85cf60366eb9939cd0f6b28987a7a8860173c610",
+      "installedAs": "/art/gifts/cast-iron-waffle-pan.758a61a3.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A cast-iron stovetop waffle pan: a round dark charcoal paper waffle iron opened slightly to show a deep grid of square paper cells, a cobalt-blue paper handle, one butter-gold paper waffle resting on the open half, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cedar-incense-cabin",
+      "kind": "gift",
+      "source": "art-source/gifts/cedar-incense-cabin.png",
+      "sourceSha256": "8e70ca5bcc00b135ea74dc6e8bc8dccf4d667f4c7f174a7ca6dcf836af8d7e4a",
+      "installedAs": "/art/gifts/cedar-incense-cabin.8e70ca5b.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A cedar incense cabin: a tiny log cabin built from rolled kraft paper logs with a pine-green paper roof and a small cream chimney, a curl of pale grey paper smoke rising from the chimney, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "ceramic-ramen-set",
+      "kind": "gift",
+      "source": "art-source/gifts/ceramic-ramen-set.png",
+      "sourceSha256": "1c980d0416d968180773c8b251e1c4730ae492eb3f0579fe19785052b1d3f2ef",
+      "installedAs": "/art/gifts/ceramic-ramen-set.1c980d04.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A speckled ramen bowl kit: a large cream speckled paper bowl with a pine-green rim band, a pair of kraft paper chopsticks resting in a notch on the rim, a matching cream paper ceramic spoon beside it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "chili-crisp-flight",
+      "kind": "gift",
+      "source": "art-source/gifts/chili-crisp-flight.png",
+      "sourceSha256": "5e91b782c04bb21829e1b7a13b18107eefde417c3f8b9ee47de7414ee60ce8c2",
+      "installedAs": "/art/gifts/chili-crisp-flight.5e91b782.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A chili crisp tasting flight: three small round glass jars made of translucent vellum, filled with layered vermilion, deep red and amber paper flakes, with cream paper lids, standing together on a short cream paper tray, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "clear-cassette-player",
+      "kind": "gift",
+      "source": "art-source/gifts/clear-cassette-player.png",
+      "sourceSha256": "7e819f9da1e44ce6ac18111df05cf6737d4df7dc5deec0442e5817a765e8d993",
+      "installedAs": "/art/gifts/clear-cassette-player.7e819f9d.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A clear cassette walkman: a rectangular translucent vellum paper tape player showing a mulberry paper cassette with two cream reels inside, a row of chunky cream and butter-gold paper buttons on top, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "clicky-switch-keychain",
+      "kind": "gift",
+      "source": "art-source/gifts/clicky-switch-keychain.png",
+      "sourceSha256": "df130220a8c0f6f8d62a6013b1553548a40a1936f390e94f5df42f1e71ad2889",
+      "installedAs": "/art/gifts/clicky-switch-keychain.df130220.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A mechanical keyboard switch fidget keychain: a small cobalt-blue paper frame holding four chunky square paper keycaps in cream, vermilion, butter gold and pine green, a little butter-gold paper key ring attached at one corner, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cursed-1998-fruitcake",
+      "kind": "gift",
+      "source": "art-source/gifts/cursed-1998-fruitcake.png",
+      "sourceSha256": "45cb686dbaf31fdad52bcad8964ff57e10a02a19e0e83a1fa260e1293d2e1c2d",
+      "installedAs": "/art/gifts/cursed-1998-fruitcake.45cb686d.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A dense heirloom fruitcake: a heavy brick-shaped dark brown paper fruitcake studded with vermilion, pine-green and butter-gold paper candied fruit pieces, one thick slice cut and leaning against it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cursed-hotel-soaps",
+      "kind": "gift",
+      "source": "art-source/gifts/cursed-hotel-soaps.png",
+      "sourceSha256": "7a64e681b817833281bd32030a78e82192b5245b18c4fd2a0faea16a8ac21aaf",
+      "installedAs": "/art/gifts/cursed-hotel-soaps.7a64e681.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A vintage hotel soap tin: a small open rectangular mulberry paper tin filled with tiny wrapped soaps in faded cream, pale pink and butter-gold paper, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cursed-musical-doorbell",
+      "kind": "gift",
+      "source": "art-source/gifts/cursed-musical-doorbell.png",
+      "sourceSha256": "0e7b72124e12e43e05d0de81832530d053b76f7eb165bd2adf1589f1ab7aca42",
+      "installedAs": "/art/gifts/cursed-musical-doorbell.0e7b7212.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A novelty musical doorbell: a round vermilion paper doorbell chime box with a big cream paper push button, tiny butter-gold paper music notes springing out of its speaker grille on curled paper strips, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cursed-singing-bass",
+      "kind": "gift",
+      "source": "art-source/gifts/cursed-singing-bass.png",
+      "sourceSha256": "4c6d25d20d3486d13f0e28f6d710b0d33240ec934f8ea27e518528b195bcc187",
+      "installedAs": "/art/gifts/cursed-singing-bass.4c6d25d2.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A singing bass wall trophy: a pine-green paper fish with a cream belly, mouth wide open as if singing, mounted on a kraft paper plaque, tiny butter-gold paper music notes beside its mouth, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "felted-wool-clogs",
+      "kind": "gift",
+      "source": "art-source/gifts/felted-wool-clogs.png",
+      "sourceSha256": "daded281bf91a5f05b7e4333544e06ea9228d0e6b18f25ed5cb768daa5ab7f01",
+      "installedAs": "/art/gifts/felted-wool-clogs.daded281.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A pair of boiled wool clogs: two chunky rounded vermilion felt-paper slippers with cream paper soles and soft stitched seams, set side by side at a slight angle, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "french-butter-bell",
+      "kind": "gift",
+      "source": "art-source/gifts/french-butter-bell.png",
+      "sourceSha256": "1e2a7cd672cfe7ef0161b03b377c10ff1ac55eb135dc0581a713315fb87bfa18",
+      "installedAs": "/art/gifts/french-butter-bell.1e2a7cd6.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A French butter bell crock: a two-piece rounded pine-green paper crock with a cream inner bell lid lifted slightly to show a pale butter-gold paper butter dome inside, small cream paper dots as glaze speckles, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "frog-matcha-bowl",
+      "kind": "gift",
+      "source": "art-source/gifts/frog-matcha-bowl.png",
+      "sourceSha256": "5c855aa68d2a96353e9913c58a56fffc11d362ae56936c2d1759c5611d309af9",
+      "installedAs": "/art/gifts/frog-matcha-bowl.5c855aa6.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A matcha bowl gift: a classic chawan tea bowl built from three large smooth curved layers of cream paper with one pine-green glaze band and a thick rounded rim of the same paper, filled with frothy pine-green tea of layered green paper, a smiling green paper frog sitting large in the foam, about a third of the bowl's width, a bamboo whisk of finely cut butter-gold paper strips leaning on the rim, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "hand-crank-espresso",
+      "kind": "gift",
+      "source": "art-source/gifts/hand-crank-espresso.png",
+      "sourceSha256": "d2937ec770cea368b9c42c4fce5da69c2ca9d80be72316c3955026b7584180a8",
+      "installedAs": "/art/gifts/hand-crank-espresso.d2937ec7.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A hand-crank travel espresso maker: a compact pine-green paper cylinder press with a cream paper crank handle on top, a small cream paper espresso cup underneath catching a dark brown paper drip, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "heated-foot-cloud",
+      "kind": "gift",
+      "source": "art-source/gifts/heated-foot-cloud.png",
+      "sourceSha256": "3d1ead74334796b001044312c5d07bc9f4260b6d0d4489d06e4752aac6fa6023",
+      "installedAs": "/art/gifts/heated-foot-cloud.3d1ead74.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A heated desk foot warmer pod: a plump, puffy vermilion paper pouch shaped like a big slipper-bag with a fluffy cream sherpa lining made of feathered cut paper fringe around the opening and a small butter-gold power button, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "japanese-kakigori-shaver",
+      "kind": "gift",
+      "source": "art-source/gifts/japanese-kakigori-shaver.png",
+      "sourceSha256": "2173f9cd3ab1ee38972b0e39a3ca6b4d3a8085f1e41c85894d1cc4d01109eb26",
+      "installedAs": "/art/gifts/japanese-kakigori-shaver.2173f9cd.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A vintage Japanese kakigori ice shaver: a cobalt-blue paper hand-crank machine with a cream paper wheel crank on top and a small cream paper bowl underneath piled with fluffy white paper shaved ice and a vermilion strawberry syrup drizzle, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "knit-frog-beanie",
+      "kind": "gift",
+      "source": "art-source/gifts/knit-frog-beanie.png",
+      "sourceSha256": "544d98239ce0c879f59981523643087b2680d1c8d6dc037244f5e0fb9659e18d",
+      "installedAs": "/art/gifts/knit-frog-beanie.544d9823.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A chunky knit frog beanie: a rounded pine-green paper beanie with a ribbed paper-strip texture like knitting and a folded cuff, two big round pop-up frog eyes of cream and charcoal paper on top, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "ladybug-desk-vacuum",
+      "kind": "gift",
+      "source": "art-source/gifts/ladybug-desk-vacuum.png",
+      "sourceSha256": "7e1ff3ef93fa4ce37f548ba4930ed979ebd06ca56e64023989623a2598279f29",
+      "installedAs": "/art/gifts/ladybug-desk-vacuum.7e1ff3ef.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A ladybug desk crumb vacuum: a small domed vermilion paper ladybug-shaped vacuum with charcoal paper spots, a cream paper face with two dot eyes, tiny charcoal paper wheels, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "laser-pizza-cutter",
+      "kind": "gift",
+      "source": "art-source/gifts/laser-pizza-cutter.png",
+      "sourceSha256": "2962289fd251baa7f48d572956aa066bc62537dba1c99f5da8c8980a8fa41c80",
+      "installedAs": "/art/gifts/laser-pizza-cutter.2962289f.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A laser-guided pizza cutter: a round cream paper cutting wheel on a chunky vermilion paper handle with a small butter-gold button, a thin bright red paper strip projecting forward from the handle like a laser line, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "magnetic-floating-moon",
+      "kind": "gift",
+      "source": "art-source/gifts/magnetic-floating-moon.png",
+      "sourceSha256": "73d5d8d2015577fe0bf586d1e39768693951b12959db86e3e6ef9e34a4174f3a",
+      "installedAs": "/art/gifts/magnetic-floating-moon.73d5d8d2.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A levitating moon lamp: a round cream paper moon with layered paper craters glowing softly, hovering above a small cobalt-blue paper base, a thin gap of empty air between the moon and the base, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mini-crt-clock",
+      "kind": "gift",
+      "source": "art-source/gifts/mini-crt-clock.png",
+      "sourceSha256": "5ed4c6cb9a30407a41c76ddf1b37b08ec3b966ea2a7a01c51926e8925715ee20",
+      "installedAs": "/art/gifts/mini-crt-clock.5ed4c6cb.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A retro mini CRT clock: a chunky cream paper monitor body with a rounded glowing cobalt-blue paper screen showing a simple smiling face made of butter-gold paper pixels, two small vermilion paper knobs below the screen, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "moss-terrarium-lamp",
+      "kind": "gift",
+      "source": "art-source/gifts/moss-terrarium-lamp.png",
+      "sourceSha256": "1402387c9a7fdec80eefedbd528dbb1d27fdb9872c49c31e4d661696905250e0",
+      "installedAs": "/art/gifts/moss-terrarium-lamp.1402387c.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A moss terrarium lamp: a small glass dome made of translucent vellum paper over a mound of layered pine-green paper moss and little grey paper river stones on a round cream base, a warm butter-gold paper bulb glowing at the top, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mushroom-glass-lamp",
+      "kind": "gift",
+      "source": "art-source/gifts/mushroom-glass-lamp.png",
+      "sourceSha256": "6404a4ccc0e56b66b3976514e28fe946bcce38d27114640efe48d31796c362b7",
+      "installedAs": "/art/gifts/mushroom-glass-lamp.6404a4cc.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A Murano mushroom table lamp: a domed peach and mulberry swirled vellum paper shade glowing warmly over a slim cream paper stem and round base, a tiny butter-gold dimmer knob, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "petrichor-rain-candle",
+      "kind": "gift",
+      "source": "art-source/gifts/petrichor-rain-candle.png",
+      "sourceSha256": "ea5be0e3e4572de2e8ab92dd5d420d96e5d0d5b9fe4fb8dc245e8e55b6024794",
+      "installedAs": "/art/gifts/petrichor-rain-candle.ea5be0e3.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A rain-scented candle: a squat cobalt-blue paper candle jar with a cream paper wax top and a small lit butter-gold paper flame, a few tiny cream paper raindrops around it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "pixel-matrix-frame",
+      "kind": "gift",
+      "source": "art-source/gifts/pixel-matrix-frame.png",
+      "sourceSha256": "149afef06930783364410eb21b5a08b216efa40b60ba0ed1ab362b132a7b5aca",
+      "installedAs": "/art/gifts/pixel-matrix-frame.149afef0.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "An LED pixel art frame: a square charcoal paper frame on a little stand, its face a grid of tiny square paper pixels forming a simple cobalt, vermilion and butter-gold heart, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "pocket-burr-grinder",
+      "kind": "gift",
+      "source": "art-source/gifts/pocket-burr-grinder.png",
+      "sourceSha256": "bdbf9582e5d2fdc05fd057fee847f7716815371764d4a45d368a53b4190f5bd9",
+      "installedAs": "/art/gifts/pocket-burr-grinder.bdbf9582.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A hand burr coffee grinder: a slim cylindrical silver-grey paper grinder body with a mulberry paper grip band and a folding cream paper crank arm on top ending in a small round knob, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "pocket-synth-box",
+      "kind": "gift",
+      "source": "art-source/gifts/pocket-synth-box.png",
+      "sourceSha256": "889161f432767da0ddf94c65f7cb71a0a496d048291349bf0e5867f5c2583038",
+      "installedAs": "/art/gifts/pocket-synth-box.889161f4.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A pocket beat machine synthesizer: a flat calculator-sized cream paper device with a grid of small square vermilion, butter-gold and cobalt paper pads, two tiny round charcoal knobs and a small speaker grille, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "pocket-thermal-printer",
+      "kind": "gift",
+      "source": "art-source/gifts/pocket-thermal-printer.png",
+      "sourceSha256": "1499f7f0585f64c68f921183849f7bae0aa5c827fcc92a5f40769f6a1fd2661b",
+      "installedAs": "/art/gifts/pocket-thermal-printer.1499f7f0.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A pocket thermal sticker printer: a rounded rectangular cobalt-blue paper body, a cream paper front panel, a round vermilion paper button and a small butter-gold indicator light, a short strip of cream paper coming out of the top slot with a tiny ink doodle of a star on it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "tabletop-fire-bowl",
+      "kind": "gift",
+      "source": "art-source/gifts/tabletop-fire-bowl.png",
+      "sourceSha256": "58c7b43f80015bb5297bf07cd0adc22c2259ad1a6c4ff66780e6066172552d4f",
+      "installedAs": "/art/gifts/tabletop-fire-bowl.58c7b43f.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A concrete mini tabletop fire bowl: a round pale grey paper concrete bowl with layered vermilion and butter-gold paper flames rising from its center, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "tiny-palm-drone",
+      "kind": "gift",
+      "source": "art-source/gifts/tiny-palm-drone.png",
+      "sourceSha256": "95b513f7d373af5f9c3b1798aa7d78c6086a4d64cb0d22daacfa2e799b30b7dc",
+      "installedAs": "/art/gifts/tiny-palm-drone.95b513f7.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A palm-sized hover drone: a small rounded cobalt-blue paper quadcopter with four cream paper propeller rings, a tiny butter-gold paper camera eye at the front, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "truffle-honey-trio",
+      "kind": "gift",
+      "source": "art-source/gifts/truffle-honey-trio.png",
+      "sourceSha256": "0b4fdfcd0e6e2d17816c96f0fd09934b9a7245ec854e3f12c3567c7868bf7f8c",
+      "installedAs": "/art/gifts/truffle-honey-trio.0b4fdfcd.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A honey trio: three small hexagonal translucent vellum jars filled with amber, butter-gold and vermilion paper honey, each with a cream paper lid and a tiny wooden paper honey dipper leaning on them, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "vintage-point-shoot",
+      "kind": "gift",
+      "source": "art-source/gifts/vintage-point-shoot.png",
+      "sourceSha256": "cc1d9c77dbc1ebaff706655c73dfe7fa7e715f41080c92ec5759e29a0f2dd1a4",
+      "installedAs": "/art/gifts/vintage-point-shoot.cc1d9c77.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A compact 35mm film camera: a rectangular mulberry paper camera body with a cream paper top plate, a round charcoal paper lens with a cobalt glint, a small vermilion paper shutter button, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "waffle-linen-robe",
+      "kind": "gift",
+      "source": "art-source/gifts/waffle-linen-robe.png",
+      "sourceSha256": "441e0e646a9696b52f2d3292affbd28d6b963f0ccffd467f5fd5f6211029e648",
+      "installedAs": "/art/gifts/waffle-linen-robe.441e0e64.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A waffle linen bathrobe: a neatly folded mulberry paper robe with an embossed waffle grid texture, a cream paper belt tied in a bow on top, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "weighted-lavender-mask",
+      "kind": "gift",
+      "source": "art-source/gifts/weighted-lavender-mask.png",
+      "sourceSha256": "c35aa9d2efa76a79339e324bb31b6bdf3147e90964fa59c756bdc7acab394156",
+      "installedAs": "/art/gifts/weighted-lavender-mask.c35aa9d2.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A silk weighted eye mask: a soft curved mulberry paper sleep mask with a cream paper strap, a small sprig of lavender made of tiny purple paper buds lying across it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, slight three-quarter top view, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: slight three-quarter top view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "bonsai-ghost",
+      "kind": "avatar",
+      "source": "art-source/avatars/bonsai-ghost.png",
+      "sourceSha256": "bc8029d18905c09a4cd260f1f41aa45c5185132a2bea65670ba9032b30b9af88",
+      "installedAs": "/art/avatars/bonsai-ghost.bc8029d1.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A cute ghost figurine: a rounded cream paper ghost with a wavy hem, soft pink paper cheeks and curious dot eyes, a tiny potted pine-green paper bonsai tree growing from the top of its head, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "ceramic-frog",
+      "kind": "avatar",
+      "source": "art-source/avatars/ceramic-frog.png",
+      "sourceSha256": "f3e09814c46633c6ae7323c2ac5732485d2b0e23a032d0cc997530e1b5514a6b",
+      "installedAs": "/art/avatars/ceramic-frog.f3e09814.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A chubby frog figurine sitting on a small cream paper saucer: a rounded pine-green paper body, big pop-up cream and charcoal paper eyes, a wide smile and a tiny butter-gold paper leaf sprout on its head, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "cloud-bunny",
+      "kind": "avatar",
+      "source": "art-source/avatars/cloud-bunny.png",
+      "sourceSha256": "e7a6aaea978ac80075081531604eab724ae17c5a4a516e6a8b19d6a79bf41941",
+      "installedAs": "/art/avatars/cloud-bunny.e7a6aaea.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A fluffy cloud bunny figurine: a rounded scalloped cream paper body like a cloud, tall floppy ears with pale lilac paper insides, a butter-gold paper star hairpin and a small mulberry paper bow tie, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "matcha-bear",
+      "kind": "avatar",
+      "source": "art-source/avatars/matcha-bear.png",
+      "sourceSha256": "19858adf3a337dc49658a74381c5de27dfd233a28ee377da90a4e6366dbd5429",
+      "installedAs": "/art/avatars/matcha-bear.19858adf.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A round bear figurine: a matcha-green paper body, small round ears, a cozy vermilion paper knit scarf wrapped around its neck and a tiny cream paper teacup held in both paws, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mochi-cat",
+      "kind": "avatar",
+      "source": "art-source/avatars/mochi-cat.png",
+      "sourceSha256": "494a74edb5e8692846e39c4a3bfb03e091c8970297ab42db87fc66e2bfca7439",
+      "installedAs": "/art/avatars/mochi-cat.494a74ed.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A chubby mochi cat figurine with one paw raised in greeting: a rounded body in smooth butter-gold paper layers with a cream belly and cream muzzle, small folded ears, a vermilion paper collar with a little cream paper bell, a curled butter-gold tail, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "puffer-fox",
+      "kind": "avatar",
+      "source": "art-source/avatars/puffer-fox.png",
+      "sourceSha256": "b0c609597191afab617ef8e486abfe1689bfe1b09d01c90447b86b06e76a94c5",
+      "installedAs": "/art/avatars/puffer-fox.b0c60959.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A cheeky fox figurine: a terracotta-orange paper fox with a cream paper muzzle and chest, a puffy cobalt-blue paper winter vest, a big fluffy curled tail with a cream tip, a mischievous smile, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "tin-robot",
+      "kind": "avatar",
+      "source": "art-source/avatars/tin-robot.png",
+      "sourceSha256": "be3a527ca29579209942e8968bf587afa1563ef667533832383e9d63b837b3fc",
+      "installedAs": "/art/avatars/tin-robot.be3a527c.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A retro wind-up robot figurine: a boxy cobalt-blue paper body, a cream paper visor with two dot eyes, a small chest dial, a butter-gold paper antenna on its head and a vermilion paper wind-up key on its side, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "yuzu-duck",
+      "kind": "avatar",
+      "source": "art-source/avatars/yuzu-duck.png",
+      "sourceSha256": "f1fd8e219838d7ffad4ef0bae6adda5c936bab6d0353dc53060fb79555704b0d",
+      "installedAs": "/art/avatars/yuzu-duck.f1fd8e21.{256|512}.{webp|avif}",
+      "generator": "ElevenLabs, bytedance-seedream-5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the composed series prompt",
+      "prompt": "A plump yuzu duck figurine: a round butter-gold paper duck with a vermilion paper bill, tiny charcoal paper sunglasses and a small pine-green paper leaf with a white blossom on its head, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no leaves, no props beyond the object itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy-five percent of the frame, isolated on nothing, no text, no lettering, no logos. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-vermilion-closed",
+      "kind": "scene",
+      "source": "art-source/scenes/box-vermilion-closed.png",
+      "sourceSha256": "5a429bb51128c86fcf0a1f69ecc818a90c51829bf93537610d747e039be00aa7",
+      "installedAs": "/art/scenes/box-vermilion-closed.5a429bb5.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box; only the paper colour changed",
+      "prompt": "A closed holiday gift box: a nearly square gift box, slightly taller than wide, of vermilion riso-printed paper with a removable lid covering the top third and a straight horizontal lid seam, wrapped in a butter-gold paper ribbon that runs over the lid and down the front, tied in a generous hand-cut paper bow sitting on top of the lid; the front face is plain vermilion paper with nothing printed or stuck on it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-pine-closed",
+      "kind": "scene",
+      "source": "art-source/scenes/box-pine-closed.png",
+      "sourceSha256": "fa55e8345a11f9c0039d6f529236f93f1f82d22b1395ee87b6b491f242f289e4",
+      "installedAs": "/art/scenes/box-pine-closed.fa55e834.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "A closed holiday gift box: a nearly square gift box, slightly taller than wide, of pine-green riso-printed paper with a removable lid covering the top third and a straight horizontal lid seam, wrapped in a butter-gold paper ribbon that runs over the lid and down the front, tied in a generous hand-cut paper bow sitting on top of the lid; the front face is plain pine-green paper with nothing printed or stuck on it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-cobalt-closed",
+      "kind": "scene",
+      "source": "art-source/scenes/box-cobalt-closed.png",
+      "sourceSha256": "43682109dc4f12142ff44fc6deaa96b6ee3f1bab4d6859441e8060f356b8df36",
+      "installedAs": "/art/scenes/box-cobalt-closed.43682109.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box; only the paper colour changed",
+      "prompt": "A closed holiday gift box: a nearly square gift box, slightly taller than wide, of cobalt-blue riso-printed paper with a removable lid covering the top third and a straight horizontal lid seam, wrapped in a butter-gold paper ribbon that runs over the lid and down the front, tied in a generous hand-cut paper bow sitting on top of the lid; the front face is plain cobalt-blue paper with nothing printed or stuck on it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-plum-closed",
+      "kind": "scene",
+      "source": "art-source/scenes/box-plum-closed.png",
+      "sourceSha256": "65bd8ca3e2dfc08997679b04c0d98f0096168708120d005a55c901a0ff5dbfba",
+      "installedAs": "/art/scenes/box-plum-closed.65bd8ca3.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box; only the paper colour changed",
+      "prompt": "A closed holiday gift box: a nearly square gift box, slightly taller than wide, of mulberry-purple riso-printed paper with a removable lid covering the top third and a straight horizontal lid seam, wrapped in a butter-gold paper ribbon that runs over the lid and down the front, tied in a generous hand-cut paper bow sitting on top of the lid; the front face is plain mulberry-purple paper with nothing printed or stuck on it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-vermilion-open",
+      "kind": "scene",
+      "source": "art-source/scenes/box-vermilion-open.png",
+      "sourceSha256": "0a327937c77f967e5a4beb5c0915c4c73fa9577cb5c46b5cd5df2d38212a41fa",
+      "installedAs": "/art/scenes/box-vermilion-open.0a327937.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the open pine box; only the paper colour changed",
+      "prompt": "An open holiday gift box: the base of a nearly square gift box, slightly taller than wide, of vermilion riso-printed paper seen with its matching lid lifted off and leaning upright against the back so it rises behind the opening; the base has a straight horizontal top rim and a front wall that stands in front, with a thin shadowed band of dark paper interior visible just inside the rim; the same butter-gold paper ribbon runs down the front of the base and across the leaning lid, and the paper bow sits on the leaning lid; the box is empty with nothing inside it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-pine-open",
+      "kind": "scene",
+      "source": "art-source/scenes/box-pine-open.png",
+      "sourceSha256": "bd7c2c3fe056e479dd65ffa444c8fa97457cb8e565cdb952ac263d1862568076",
+      "installedAs": "/art/scenes/box-pine-open.bd7c2c3f.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box used as reference",
+      "prompt": "An open holiday gift box: the base of a nearly square gift box, slightly taller than wide, of pine-green riso-printed paper seen with its matching lid lifted off and leaning upright against the back so it rises behind the opening; the base has a straight horizontal top rim and a front wall that stands in front, with a thin shadowed band of dark paper interior visible just inside the rim; the same butter-gold paper ribbon runs down the front of the base and across the leaning lid, and the paper bow sits on the leaning lid; the box is empty with nothing inside it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-cobalt-open",
+      "kind": "scene",
+      "source": "art-source/scenes/box-cobalt-open.png",
+      "sourceSha256": "e70cdfb3220814aadb54100388cceabf666009c276d08366ad0ebf263dd0513d",
+      "installedAs": "/art/scenes/box-cobalt-open.e70cdfb3.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the open pine box; only the paper colour changed",
+      "prompt": "An open holiday gift box: the base of a nearly square gift box, slightly taller than wide, of cobalt-blue riso-printed paper seen with its matching lid lifted off and leaning upright against the back so it rises behind the opening; the base has a straight horizontal top rim and a front wall that stands in front, with a thin shadowed band of dark paper interior visible just inside the rim; the same butter-gold paper ribbon runs down the front of the base and across the leaning lid, and the paper bow sits on the leaning lid; the box is empty with nothing inside it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "box-plum-open",
+      "kind": "scene",
+      "source": "art-source/scenes/box-plum-open.png",
+      "sourceSha256": "a09de11b63b6d3ef1d721784f439159364bfdf5d2bd83f7aa93c52cb5c965766",
+      "installedAs": "/art/scenes/box-plum-open.a09de11b.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the open pine box; only the paper colour changed",
+      "prompt": "An open holiday gift box: the base of a nearly square gift box, slightly taller than wide, of mulberry-purple riso-printed paper seen with its matching lid lifted off and leaning upright against the back so it rises behind the opening; the base has a straight horizontal top rim and a front wall that stands in front, with a thin shadowed band of dark paper interior visible just inside the rim; the same butter-gold paper ribbon runs down the front of the base and across the leaning lid, and the paper bow sits on the leaning lid; the box is empty with nothing inside it, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view with the camera just above eye level so the top of the box is barely visible, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view with the camera just above eye level so the top of the box is barely visible | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "hero-raccoon-peek",
+      "kind": "scene",
+      "source": "art-source/scenes/hero-raccoon-peek.png",
+      "sourceSha256": "ebaa476717f980e2e32c4ae329da7195c9f2b6eb570ed33dfdbc3a6351581eb6",
+      "installedAs": "/art/scenes/hero-raccoon-peek.ebaa4767.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "An open pine-green paper gift box with a butter-gold paper ribbon, its lid leaning upright behind the opening, with a cheeky paper raccoon with cream paper fur, a charcoal riso-ink mask across the eyes, charcoal ear tips, small round ears and a bushy ringed paper tail with charcoal rings, wearing a vermilion paper Santa hat with a thick cream paper brim and a round cream pom-pom peeking out over the straight front rim, both paws gripping the rim, big curious eyes, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny charcoal nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view at eye level, object centered and filling about eighty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view at eye level | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mascot-hello",
+      "kind": "scene",
+      "source": "art-source/scenes/mascot-hello.png",
+      "sourceSha256": "d5a43c96036b01036108d179365ef615846952adf5a20b2a9b5603ac876e3436",
+      "installedAs": "/art/scenes/mascot-hello.d5a43c96.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "third attempt: edited from mascot-sneak used as reference for the character",
+      "prompt": "A cheeky paper raccoon with cream paper fur, a charcoal riso-ink mask across the eyes, charcoal ear tips, small round ears and a bushy ringed paper tail with charcoal rings, wearing a vermilion paper Santa hat with a thick cream paper brim and a round cream pom-pom, seen from the waist up, waving one paw hello with a lopsided grin, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny charcoal nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, waist-up portrait, object centered and filling about seventy percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, waist-up portrait | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mascot-sneak",
+      "kind": "scene",
+      "source": "art-source/scenes/mascot-sneak.png",
+      "sourceSha256": "10533fb8db9a75d28c806cac0233512b4d1f2895b665313b0dcd4234e1723379",
+      "installedAs": "/art/scenes/mascot-sneak.10533fb8.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the raccoon in hero-raccoon-peek used as reference for the character",
+      "prompt": "A cheeky paper raccoon with cream paper fur, a charcoal riso-ink mask across the eyes, charcoal ear tips, small round ears and a bushy ringed paper tail with charcoal rings, wearing a vermilion paper Santa hat with a thick cream paper brim and a round cream pom-pom, full figure, tiptoeing away on the tips of its toes while looking back over its shoulder with a guilty grin, hugging a small closed vermilion paper gift box with a butter-gold paper ribbon and bow under one arm, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny charcoal nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "mascot-cheer",
+      "kind": "scene",
+      "source": "art-source/scenes/mascot-cheer.png",
+      "sourceSha256": "9835e187876054d6791c98a4e1b5b02bb8fb5794a2eac78a1e56503d766abc3a",
+      "installedAs": "/art/scenes/mascot-cheer.9835e187.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the raccoon in hero-raccoon-peek used as reference for the character",
+      "prompt": "A cheeky paper raccoon with cream paper fur, a charcoal riso-ink mask across the eyes, charcoal ear tips, small round ears and a bushy ringed paper tail with charcoal rings, wearing a vermilion paper Santa hat with a thick cream paper brim and a round cream pom-pom, full figure, both arms raised in victory with a wide happy smile, standing firm with feet apart, as a faithful miniature figurine handcrafted from cut, layered and scored paper. Face: simple charcoal ink-dot eyes and a tiny charcoal nose, at most a small soft blush, no pink ears, no pink paw pads. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, full figure, object centered and filling about seventy percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level, full figure | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "orn-santa-hat",
+      "kind": "scene",
+      "source": "art-source/scenes/orn-santa-hat.png",
+      "sourceSha256": "e6c5f61a768e09a2b628ee7b0d16ecbaf1dc5735587d1c6cd45a0f0ef48e258b",
+      "installedAs": "/art/scenes/orn-santa-hat.e6c5f61a.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "second attempt from the brief prompt, adding a request for a smooth pom-pom",
+      "prompt": "A vermilion paper Santa hat seen from the front at a slight three-quarter angle: a soft cone that droops to the right, a thick cream paper brim and a round cream pom-pom hanging at the tip, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front view at a slight three-quarter angle, object centered and filling about seventy percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front view at a slight three-quarter angle | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "orn-holly",
+      "kind": "scene",
+      "source": "art-source/scenes/orn-holly.png",
+      "sourceSha256": "b5a1e50c08706b7189b949df0806ce0e3e79f40c5f7a214f1f5a6f5620071add",
+      "installedAs": "/art/scenes/orn-holly.b5a1e50c.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "A sprig of holly: three pine-green paper leaves with cut spines and visible paper thickness, joined at a short stem, with three round vermilion paper berries, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, top-down flat view, object centered and filling about seventy percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: top-down flat view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "orn-star",
+      "kind": "scene",
+      "source": "art-source/scenes/orn-star.png",
+      "sourceSha256": "1f7a8eded0733ac48e29aed94e738d0a5b3aaacabff920301aca4afeefbb2fae",
+      "installedAs": "/art/scenes/orn-star.1f7a8ede.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "A plump five-pointed butter-gold paper star built from two stacked layers of gold paper slightly offset, with soft rounded points, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view, object centered and filling about sixty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "orn-snowflake",
+      "kind": "scene",
+      "source": "art-source/scenes/orn-snowflake.png",
+      "sourceSha256": "7e772d3b5d71c8ee6555cefd09ccb39dc44e0bd2f817ccd94930ae203f3b13a0",
+      "installedAs": "/art/scenes/orn-snowflake.7e772d3b.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "A paper-cut snowflake of pale cobalt-tinted vellum with six symmetrical arms and clean cut openings, made of two offset layers, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, top-down flat view, object centered and filling about sixty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: top-down flat view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "orn-bell",
+      "kind": "scene",
+      "source": "art-source/scenes/orn-bell.png",
+      "sourceSha256": "a6df0a1eaa3b57237e4a92c439fb0f52bc93f08fd8397f03a578463a37e88d0e",
+      "installedAs": "/art/scenes/orn-bell.a6df0a1e.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt",
+      "prompt": "A butter-gold paper jingle bell with a visible paper seam and a small clapper, hanging from a short vermilion paper ribbon loop, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, front three-quarter view at eye level, object centered and filling about sixty percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: front three-quarter view at eye level | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "logo-wordmark",
+      "kind": "scene",
+      "source": "art-source/scenes/logo-wordmark.png",
+      "sourceSha256": "822dced6abbe7cb8ee9f954aa1134c8ea7b85af12465490f90eec54cfdab6641",
+      "installedAs": "/art/scenes/logo-wordmark.822dced6.{256|512}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt with \"no text, no lettering\" replaced by \"no other text, no extra words\"",
+      "prompt": "A wordmark made of hand-cut layered paper letters reading exactly \"PEEL & STEAL\" on one line: \"PEEL\" in vermilion paper, a butter-gold paper ampersand, \"STEAL\" in pine-green paper, chunky rounded letters with visible paper thickness, neatly aligned on a single baseline, as a faithful miniature replica handcrafted from cut, layered and scored paper. Built from a few large, smooth, curved paper layers with visible paper thickness, in one or two coloured risograph-printed papers plus cream; kraft cardboard appears only as a thin edge detail, never as a floor. No stripes, no checker or mosaic pattern, no faceted low-poly geometry, no display base, no plinth, no ground plane, no scene, no background, no props beyond the subject itself. Visible paper fibres, clean cut edges, fine riso grain. A hard light at a low grazing angle from the upper left makes every edge and layer cast a crisp micro-shadow, with a soft warm fill from the right. Shot with a 90mm macro lens at f/11, straight-on front view, object centered and filling about ninety percent of the frame, isolated on nothing, no text, no lettering, no numbers, no logos, no watermark. Crafty, warm, desirable.\nlens: 90mm macro | aperture: f/11 | angle: straight-on front view | lighting: hard raking light low from upper left, soft warm fill right | grade: warm soft shadows, clean paper midtones, cream highlights, saturated riso inks | grain: fine riso grain on paper"
+    },
+    {
+      "id": "hero-base",
+      "kind": "layer",
+      "source": "art-source/scenes/hero-base.png",
+      "sourceSha256": "573f92b478e4b40299375babc6e62db19e059ec625ad32ee0c994c2cc85b3555",
+      "installedAs": "/art/layers/hero-base.573f92b4.{512|1024}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box: its body without the lid, in the same position; the prompt was not recorded",
+      "prompt": null
+    },
+    {
+      "id": "hero-lid",
+      "kind": "layer",
+      "source": "art-source/scenes/hero-lid.png",
+      "sourceSha256": "6c01e3aadcec7e06e3d1ded5c8fe1a11b02d7a4fde1675494cb81490c1593eca",
+      "installedAs": "/art/layers/hero-lid.6c01e3aa.{512|1024}.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "edited from the closed pine box",
+      "prompt": null,
+      "instruction": "Image edit on the approved closed pine box: return only its lid together with the ribbon bow on a transparent background, nothing else, same angle, same lighting, same colours, edges unchanged."
+    },
+    {
+      "id": "paper-texture",
+      "kind": "texture",
+      "source": "art-source/scenes/paper-texture.png",
+      "sourceSha256": "510e2bcf7386259d2c357e91c393fb5e6b842408911bb5e7f3a08ccdec517006",
+      "installedAs": "/art/textures/paper-texture.510e2bcf.{webp|avif}",
+      "generator": "fal.ai, Seedream 5.5 (1:1, 1K, transparent background)",
+      "made": "generated from the brief prompt: the first render, with its weave. A lightened and smoothed copy was delivered first and was set aside (not in this repo); the installer stretches the fibre back around the picture's mean before shrinking it",
+      "prompt": "Flat-lay photograph of a single sheet of warm cream linen-textured paper filling the entire frame edge to edge, perfectly even soft lighting, fine visible paper fibres, a very subtle riso print grain, no objects, no folds, no shadows, no vignette, no borders, no text. Calm, warm, barely-there texture that text stays crisp on.\nlens: 50mm | aperture: f/8 | angle: perfectly perpendicular top-down | lighting: even, shadowless softbox | grade: warm cream, low contrast, no colour cast | grain: fine"
+    },
+    {
+      "id": "icons/apple-touch-icon.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/apple-touch-icon.png",
+      "made": "composed from the raccoon in its box (hero-raccoon-peek); 180 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "d66e11a7ed082f35f2635e6fa5d098669bd424d6820ee30d933ff82fb450f3b3"
+    },
+    {
+      "id": "icons/favicon-32.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/favicon-32.png",
+      "made": "the pine box alone (box-pine-closed), 32 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "2fbb742d59cb826db2ddc90a76cb867a59b10b2d6bec5d3800f140175385d9f7"
+    },
+    {
+      "id": "icons/favicon-64.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/favicon-64.png",
+      "made": "the pine box alone (box-pine-closed), 64 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "848adab723be7ec7f302b6fd92d5682051e546844506b58c5c40a1acfdd0ad3a"
+    },
+    {
+      "id": "icons/icon-192.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/icon-192.png",
+      "made": "composed from the raccoon in its box; 192 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "f08fcbe18f409e48aa46ea042a1d2427e80a965ed0cb1aed60a196b5f17be677"
+    },
+    {
+      "id": "icons/icon-512.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/icon-512.png",
+      "made": "composed from the raccoon in its box; 512 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "4c61cb9d09d3d9d5e2e4c9a6f108b7f424c9944f179b9fa9f82f9d9be55de89f"
+    },
+    {
+      "id": "icons/icon-maskable-512.png",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/icons/icon-maskable-512.png",
+      "made": "composed from the raccoon in its box, inside the 80% safe zone; 512 px",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "4951255d720b66c999064ff7dda9555328cd498bf902895d2b176360ac5ee02b"
+    },
+    {
+      "id": "og-image.jpg",
+      "kind": "derived",
+      "source": null,
+      "sourceSha256": null,
+      "installedAs": "/og-image.jpg",
+      "made": "composed from the raccoon in its box and three boxes; 1200×630",
+      "generator": null,
+      "prompt": null,
+      "fileSha256": "0250c93633ee95787106344e0a58bf02bb379c06da94b728f36d9f6659fb0038"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+/* ==========================================================================
+   PEEL & STEAL — Motion
+   Paper moves like paper: a small wind-up, a move with overshoot, a settle.
+   One thing moves at a time, and when the table has to read a result, the
+   page holds still.
+   ========================================================================== */
+
+/* A box set down on the table: it lands, squashes, and springs back. */
+@keyframes box-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-26%) scale(1.06) rotate(-2deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(1%) scale(1.04, 0.94) rotate(0.6deg);
+  }
+  74% {
+    transform: translateY(-3%) scale(0.98, 1.03);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --shake-amp scales the swing: a seat's first shake is gentle, the last one hard. */
+@keyframes box-shake {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0);
+  }
+  15% {
+    transform: translateX(calc(-4% * var(--shake-amp, 1))) rotate(calc(-2.6deg * var(--shake-amp, 1)));
+  }
+  35% {
+    transform: translateX(calc(3.6% * var(--shake-amp, 1))) rotate(calc(2.2deg * var(--shake-amp, 1)));
+  }
+  55% {
+    transform: translateX(calc(-3% * var(--shake-amp, 1))) rotate(calc(-1.8deg * var(--shake-amp, 1)));
+  }
+  75% {
+    transform: translateX(calc(2.2% * var(--shake-amp, 1))) rotate(calc(1.2deg * var(--shake-amp, 1)));
+  }
+  90% {
+    transform: translateX(calc(-1.2% * var(--shake-amp, 1))) rotate(calc(-0.6deg * var(--shake-amp, 1)));
+  }
+}
+
+/* A shake dot filling in. */
+@keyframes dot-pop {
+  0% {
+    transform: scale(0.2);
+  }
+  60% {
+    transform: scale(1.6);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* The box steps forward when it is time to tear it. */
+@keyframes box-zoom {
+  0% {
+    transform: scale(0.94);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* The band gives way: a short squash, then the paper springs open. */
+@keyframes box-tear-pop {
+  0% {
+    transform: scale(1);
+  }
+  22% {
+    transform: scale(1.05, 0.93) rotate(-1deg);
+  }
+  60% {
+    transform: scale(0.96, 1.06) rotate(0.8deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* The seal, folded back on itself, is yanked off up and to the right. */
+@keyframes seal-yank {
+  0% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(46%, -120%) rotate(16deg);
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Freed, the lid jumps, tips over its right corner and drops off the box's
+   right side, out of sight. */
+@keyframes lid-spring-off {
+  0% {
+    opacity: 1;
+    transform: translateY(-1%) rotate(-0.5deg);
+    filter: drop-shadow(0 0 0 rgba(40, 28, 14, 0));
+  }
+  30% {
+    transform: translate(2%, -18%) rotate(-5deg);
+    filter: drop-shadow(0 22px 16px rgba(40, 28, 14, 0.32));
+  }
+  62% {
+    opacity: 1;
+    transform: translate(34%, -16%) rotate(20deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(78%, 26%) rotate(48deg);
+    filter: drop-shadow(0 10px 8px rgba(40, 28, 14, 0.25));
+  }
+}
+
+@keyframes glow-rise {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+
+@keyframes glow-breathe {
+  from {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.7;
+    transform: scale(0.95);
+  }
+}
+
+@keyframes rays-in {
+  from {
+    opacity: 0;
+    transform: scaleY(0.4);
+  }
+  to {
+    opacity: 0.85;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes rays-sway {
+  from {
+    opacity: 0.85;
+    transform: rotate(-3deg);
+  }
+  to {
+    opacity: 0.6;
+    transform: rotate(3deg);
+  }
+}
+
+/* A spark leaves the opening, rises and fades. --x and --rise are in
+   hundredths of the box's width. */
+@keyframes spark-fly {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.4) rotate(0deg);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--x) * var(--gb-w) / 100), calc(var(--rise) * var(--gb-w) / -100)) scale(1) rotate(160deg);
+  }
+}
+
+/* The gift rises out of the box, overshoots, and settles on the rim. */
+@keyframes gift-burst {
+  0% {
+    opacity: 0;
+    transform: translateY(34%) scale(0.6);
+  }
+  38% {
+    opacity: 1;
+    transform: translateY(-9%) scale(1.08);
+  }
+  62% {
+    transform: translateY(3%) scale(0.96);
+  }
+  82% {
+    transform: translateY(-2%) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes stamp-slam {
+  0% {
+    opacity: 0;
+    transform: rotate(-7deg) scale(2.2);
+    animation-timing-function: cubic-bezier(0.55, 0, 0.85, 0.36);
+  }
+  62% {
+    opacity: 1;
+    transform: rotate(-7deg) scale(0.94);
+    animation-timing-function: cubic-bezier(0.16, 0.84, 0.44, 1);
+  }
+  82% {
+    transform: rotate(-7.5deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-7deg) scale(1);
+  }
+}
+
+@keyframes rise-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* A ring that leaves the button while the snatch window is open. */
+@keyframes pulse-ring {
+  0% {
+    box-shadow:
+      0 var(--lift) 0 var(--edge),
+      0 calc(var(--lift) + 6px) 14px -6px rgba(84, 56, 24, 0.5),
+      0 0 0 0 rgba(238, 182, 90, 0.85);
+  }
+  100% {
+    box-shadow:
+      0 var(--lift) 0 var(--edge),
+      0 calc(var(--lift) + 6px) 14px -6px rgba(84, 56, 24, 0.5),
+      0 0 0 16px rgba(238, 182, 90, 0);
+  }
+}
+
+@keyframes chip-pop {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.6);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+@keyframes chip-bob {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-4px);
+  }
+}
+
+@keyframes toast-in {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -14px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+/* -- Utilities ----------------------------------------------------------------- */
+
+.anim-box-drop {
+  animation: box-drop 640ms var(--ease-out-back) both;
+}
+
+.anim-row-in {
+  animation: rise-in 420ms var(--ease-out) both;
+  animation-delay: calc(var(--stagger-i, 0) * 70ms);
+}
+
+.anim-pulse-ring {
+  animation: pulse-ring 900ms ease-out infinite;
+}
+
+/* --------------------------------------------------------------------------
+   Less motion: nothing loops, nothing slides; things simply are.
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+
+  .anim-pulse-ring,
+  .gb-chip {
+    animation: none !important;
+  }
+
+  .gb-chip,
+  .toast-banner {
+    transform: translateX(-50%);
+  }
+
+  .confetti-canvas {
+    display: none;
+  }
+}
+
+/* -- The reveal's light: it rises, then settles or keeps glowing ------------- */
+@keyframes aura-rise {
+  0% {
+    opacity: 0;
+    transform: scale(0.35) translateY(30%);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.12) translateY(-4%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes aura-settle {
+  to {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+}
+
+@keyframes aura-breathe {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.72;
+    transform: scale(0.94);
+  }
+}
+
+@keyframes aura-rays {
+  from {
+    opacity: 0;
+    transform: scaleY(0.3);
+  }
+  to {
+    opacity: 0.9;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes aura-turn {
+  from {
+    transform: rotate(-5deg);
+    opacity: 0.9;
+  }
+  to {
+    transform: rotate(5deg);
+    opacity: 0.6;
+  }
+}
+
+@keyframes aura-gloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  35% {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0.25;
+    transform: scale(0.9) translateY(8%);
+  }
+}
+
+/* Plum smoke climbs out of a cursed box, hangs, and sinks back in. */
+@keyframes smoke-climb {
+  0% {
+    opacity: 0;
+    transform: translateY(40%) scale(0.6);
+  }
+  35% {
+    opacity: 1;
+    transform: translateY(-18%) scale(1.1);
+  }
+  60% {
+    opacity: 0.85;
+    transform: translateY(-22%) scale(1.18);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10%) scale(0.9);
+  }
+}
+
+@keyframes box-shudder {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  20% {
+    translate: -3px 0;
+  }
+  40% {
+    translate: 3px 1px;
+  }
+  60% {
+    translate: -2px 0;
+  }
+  80% {
+    translate: 2px 0;
+  }
+}
+
+/* The seal holding on under the finger. */
+@keyframes seal-strain {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 0.7px -0.9px;
+  }
+}
+
+/* -- The showdown: a bid turns over like a card ---------------------------- */
+@keyframes bid-hide {
+  to {
+    opacity: 0;
+    transform: rotateX(90deg);
+  }
+}
+
+@keyframes bid-show {
+  from {
+    opacity: 0;
+    transform: rotateX(-90deg);
+  }
+  to {
+    opacity: 1;
+    transform: rotateX(0);
+  }
+}
+
+@keyframes bid-score-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bid-top {
+  0% {
+    background-color: rgba(255, 204, 82, 0);
+    transform: scale(1);
+  }
+  30% {
+    background-color: rgba(255, 204, 82, 0.4);
+    transform: scale(1.025);
+  }
+  100% {
+    background-color: rgba(255, 204, 82, 0.14);
+    transform: scale(1);
+  }
+}
+
+/* A gift flying from one shelf to another: across on one axis, an arc on the other. */
+@keyframes fly-x {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--dx));
+  }
+}
+
+@keyframes fly-y {
+  0% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  45% {
+    transform: translateY(calc(var(--dy) * 0.5 - 70px)) scale(1.5) rotate(-12deg);
+  }
+  100% {
+    transform: translateY(var(--dy)) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes row-hit {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  25% {
+    translate: -6px 0;
+  }
+  50% {
+    translate: 5px 0;
+  }
+  75% {
+    translate: -3px 0;
+  }
+}
+
+@keyframes room-dim {
+  0% {
+    opacity: 0;
+  }
+  22%,
+  55% {
+    opacity: var(--dim-peak);
+  }
+  100% {
+    opacity: 0;
+  }
+}

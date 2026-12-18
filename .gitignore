@@ -1,0 +1,12 @@
+node_modules/
+.netlify/
+.DS_Store
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+tmp/
+.playwright-mcp/
+*.log
+
